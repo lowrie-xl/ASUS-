@@ -1,0 +1,2476 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Aura Studio · 灯效工作台</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAARb0lEQVR4nOVbC5hUxZU+p6ruo7tnpqcHZhhAYFAQQSA8VuLuoqhRv+jqumgwHxEkvmKIq4mu7mbNKiJ56JJVIyExQY1GDGuIEiXEJHw+MAiICxIJIPL0AQPDzHTP9PM+qmq/U909DjoDqBgRDt+FS3XdqvqrzqvOqULogmbM0GzmTNAAqAE0m3YbnMkYXKiUOk1raADAGjgiSbciwk7G2J+VgsWPzoIXAFABaJwxA3DmTHrfn/D9BZMmab5wIUp6/+rt4TRAfj0AjOUCQEkARc0pmhs4soiGxBAYA2AcQIamdA1oOeeRO8Wj78dWJuz8nwkztFg2E8PJtxQGOzFnnm3DBCkBAl9RRUl9oPmG/jkSSWtiWaQXAG7ZDDgH8H1Y5mW9axbMdreUMZa/wPJL+YfLvqPPsB14knOo8QuKKjJEZPAZJK01sbyyXSakhFbfg0se/x6+2HkSWFnmqWDqbXqC46olCFATFFTIGApkyMw0fQYfGjthICyEibARRsJKmIGqlRXelFnQYGn1GkMWl6GSgMjhaCKtJReMK63aAmSj598GO0kxFllbAwgJj1k2i0upQmAl8HiUPEQMOWEjjISVMEP55yvuDKe4Ef5YPkesggKOYtKgw0iUiUJeTv3F7WI+Tvq15hWb1FrhsBGhT0buKGP9D5CWwmYs9NT6zFA2RsQ2hxO44COlrzQebXLfJSEnrFzgSMIuGLCJ3EZQBU3G/hiYAEOK28hVgU0keR9vrCUDJMf3WCDNAA1mgPECGTSQi2s8vCPUvzvcRFgNZgYNApFVa+NIH6nu7SdBxOwaCLugDd8xhPx9pIuu8LFM4lhi/K5IHCr/ay1Le26ylPTRkWgysDROXRrnYeIArRTYrjBRgMDTRyh4M1CwXG7G6RdoP3dwCRcH/BVL4CMcdm1dKd9Y+dMgndyuOocflJImXMAYe29WtAappDGrHDmp2/3LwZTvF46RJQ7jrFN98liUQtrWM8bJU/1AOTIGDEt9aw3Rqr5s8ClXWA0nn8dDn4I/7KNzgNYSnKiAN1Y9Hr608MqClCFIqTpaRCa04ziKBuN7+fdaQg6u60qtNXqFXKceEBw3QjOABWKlkjdiyi0XkaEuFAoMaDJKZDsRRZPreR5qs60vkmW7inOuA99HKYOOcsa53LH+N+G48//bGXPOzdbBOAGv/SFFurpED0wwyCR36UU/OiXnF9JQEe+ph5880ldagbBsveudnWLnji1WJFKhR4wc4zFOISgO+5r2sjc3b7Aty9bDR4z23UjErF57e4pt/OvrtmaoT60fxKrcChJaKIQevNz4pgz9AE8cMsyvreulpJSgpIL1r6918vkMNgwcHPTt1xCGgW84bsOGdXamLcnq+/QPjx80JAh9H7kl9OZNG+xkSxMHCPQ/f2NFpK5hFAu8sNtJEN1xgNISLIfDu28uDb1sk0ZRxWZ9/56WaVddnG1PAToO6H1NeX7W+BG9p0y7Nj3zu7ekkilg5eDpWePH1Y8ee4o375G5re1tRTcr4oK+4F8m9qzd2hJ/csosGwK/GL1zo3DTM/cFS+Tu9HPPrWiiDTkFNRPVoGb81+zq+Y/+rHLxH17eW1sXkZ4HWF0N6sGfL6yYces3a3618Nmm4SP7B7ksYGUl6D/9cZU7bfLEunxmr35r49Nh70Gj7MBT3U8AdCcCpdBnIbtPK6Ug6rh66IhRfioFmMsEmE1r7FkbUf36DwwHnTg0yOUBM5kAtZLQ9zhXDTx+UDBo8LAgDAHa233TS2XM1g1DhvoNLTu4Zhx8L2s6smwXhlf34Rvi0YBAvLurwEiLO46F1Db1QX21NvtMIwKixQafeFLQu09/eVy//rK5WTLSR74ncPCJQ8PKqkqVbd/DCrl9hrvNIuNHVIKsZE40KODIQAgALrhZOWEVw7CcMeAWABMctELgjH7VFKU29Uk0TGedLBMBpI0IdUJ9lDciFgfNhCClCsRN1Db1QX0xwQm9KadvyJ2lclKpVIeZsVkGNP2FxEoHsXLMxLkP8Bh3kTHwCgVc/tJzLhWFQYiWzWHTht3Wzu2brdWvrnSINcliWFzA9rdy4o03NtqvrV3tFNmfQDLY0wRs42tr3NXNO8JsNkXG2gzU93Owonlb+ObG9fb2nTkhuCAtD54P+OqrKxzqg/qiPqlv+mb1K8udXW9vF+vWrrNtG7Tv+2hboFctX+a0pZJMcE4R8gNiQ3qm39e1ElQqhEiFDauXzPZfWfxt34nWYCGfxcFDhgVmNYXQ77y9U2SzaYo5636DTgqFZdFq69bGRtbS2iQCQOzff2AQi1WQEtTJZAvfs3uX0BzVwKo6lqiMm6XK5rOwOblbMaUx0aNW1df3CaWUGAQ+7Ni2xSJGicWqVL/+DWEYkiVQsHXLZotWz7Jt3TDwxEDKkELAeuuWTTbnNki/TQ37x+nWGV+Z43hZnyzWh1OCWJ4hYhMGEAQ+Xnb519KXX/n1TCadZqTZt27dLG678ZqEe+5FduSGb0VlAQEthB6tzTp1w9XemIYB+du+e09KhQoYR/AKHv7Hv11bQ6B/8KN5LU7ENfqFuGPWt2+s2bFzq3XP/Q819+xRq/wgJFMK9/3PrKrlLy6NfH/23NYTBg0JC/k8VlRWql8+/EDFwv99uPLW2+9Kjjv1NC+TybDKykr1u2d+E33gx/fEy6u6Pzd3MQFwMEI07OhGHX3NN25Mjx4zIMiki5J1+hnDvQXz7o81fWlqRY9/+Bz6LcVPnDrAd351mrhkzNjMeWeNKjSmit5I32qQzzxzdpQ+/tIXx+Ubk8UIVO8EqP+7YGJ21YqX3KmTzs42poCUAtTGQe1653K+b+9efuXVl2RJnAhYVZx0z9czr6x6yb1m+tcyBI4sj2UD9Btwc/qJxx+p2LM7yQ7JE8RD4ADqlJROoZDHlhZg+VwOKT2oMapIYekggDDpQ9he9MO5Q6LAQUmJzXlgbcmsGUksFqO0laFUACyZKpbbTszUpW+SeeCtySzjlOfDKPiBj0IIaGsDTCVzJkkThFFNY7EsG9rbQ1QyRNLGXAjIZrNolPQhcwB2t/KdMiyI4PseEvsNqIWwLYwyW4CmlGFbSwuDfE47dTaiY6IsIGIAIYlBup3VRUA6x8UMR8YtUG2plAFdbYEU/WPGF6zioNvTbSyZbGGJCEh7QIx8IKwSIPO5LCaTzayiAnQ8Hg39EDAuQL3qe3Yq2cwsIaBPHxHmQ8CYAP1aUlq5bA6L2r2L/MCH5QAgTVoyUjdeN63HU2eeW5BBCLbj6K3bNlubd2yx7btu9VJ/WWUhCAQLQe5uVOHKF4Of/3Vt1dupRhZxXGMT25IptvQPiyPU/MVfvqpXvDqhyJ8nC/OnZxdHs9l2dv5Fk3vV9z5OUh9k5p5fuiTatLeRX3jeRXUnnHBS4HseeXywfNlSd+/eRv7liefUkRda8Dx0HEeTGGVzGcY4U+Rqf3wOOAChGSJiIgyCCwqFJJVZUsCuQlYsQYjpgPHWTW6tEBFjCrP5Am0PfCyHJP8G1OEEfRwlqM0fgHvnPtpy4Tmj820hGBGQEnDsiNF9rr3u5vabrrusPSmLfkUFAz3hrHPYAPecxPTJ/87bMsWmqmIAM+cC9BhcaP71/IdaMtKcXjAi8M1b6mteWbXc+f3TC/ZmFWBZBO6de0r8gbk/rFr87NNNnIMui8BTS1ZFb5g+pecTi5Y29akD2SECG5qscyeM7d3W2oaHTwkqDbbtaDJ9b+0DQUqQZqQ6EVWJRE8Vjcb03nbgyWSOSaWhvldMJRI9lKvi2NrmQ1s6byZQqwjEIgmMJ/IqWQDe2FhUgr16xVRVZdx8Q0pw956iEswnohiJxjT1kckYJWisQ3tFlFm2o6sTPRX52jveCUVZCZIijcaiOtmijdweFiVIpJQE143oHj1AZeyoaS8RJ+WtgGSvpgpUKKOmbo8oKOIZxgRURG0IAttMQAX9TKuCCAkXVK461lFfCEvTRCcixXJyo3tUgbIdV1Mf8TixYVSR20bvkUhE046xKi40gtBlMyhljFF5Bx0OJcgYA1I+835yb2XZEYpEo3rTxtetdWtXOvN/+WDFoMFDg3whjwwUPP/u23zlsufd+vgef9jAkbbWFE1isG1nO6zZ8FRgv+1Hnzr3Yi8WI22v4HUE/O2Tj8V2bN9qPfbEs9H6+r7S93wkjlvw6AOx9etWOg89sCA2dPjngiDUWBmvVA/Nm1P5xsZ19tx7f1w5/oyzCzSmsiOUbG3lQnBFHuPBOABv+NmBXeFVv53tr1i0vytMCo3+5PM5dFxXp5ItrLl5H7cE01U9+4PmTmnCpSYuEOSGGvvtF7dVilQFiZVt+ib3NpQSBONARxNcxzGbLIo2+UEAthAQSAkWQ51q2oZBKLGyqlrV1/eWuVwOI5Gopg86u8Kh16ZGTJhunf3VOU7hgK4wdDMz5YeZDZhxhWfdPaf16muvyqTToVEw5Z0acfVXLv5C7bsp27ns9t+FFBEy5aXDOrRJMm2y4mGTDrGSnco7DeT95dSGCa9xgKfvv4r7ja8Ei/74alMsGjHambiIzGlFTOglzzwbuX765T2Lq1rq7wAGTRzcDBZd4ajr6vGnf6FADRPwsoYNZQh9ewk1avSYgv+W61TWcJ3cFyDntFcuNUWbiRJ17FVN+KrjfEZH3e7KZRhCZVzoXoP+Hipq8n7DgEi4e3fIyUssLgQDPwA8dfwErzqRULszzXS26ePpAMZoEEWFQoClVkABDmLXciaVVosWrDhQbXxy0kiHknPRH6Kc2lRSlFhKY6gAVRiCLAEgEUAQIMP34oMawo+3GdIAEInV0jYTPK+Am9avs8eNOz7gSL5+aaCKQygBtry52U622mYC3JgLh5uE5ibAm9y9CZobt4p0GrC6xjXnwIgZqV9yl9es2WSn29N0OEpHKmoP6grgtx7sLiiqgFsc0i279II7T8l5FBStLgZFjYYydbSxu+VgJ0Otex3/d9qNVRuzeTiJkIR+HvZsW40UCR485GQTPA1DWmWKrRo/wARFW1uaOOpAT/rPlyO9TxjN/AJFJrpOlOCND4XdZjmM7Y/ZsH7Z/HDpw1cVSA6Vfi8s3qkZcNyoIr848LP7yfPhJsuJEmDtUfi8JJ6diVEeApQ+bdLdzqkX3WJ5eQLPPlpqjHEO1MCICVNEdd3xkb8899Ogfd/2onHtLKlGE0szxe+lzj4J0h0pumIC5QNZHIhV9+XDTr/CGjTmfG5WvpMC7orwpl90zwEd3ZrskFVMOeUPL2sfXtJglVJ4Xq608gdZC3EozdIs+gVyYo705CiNk0KWhzk5SrS/EjkSwUMJOPtk0uNHK4lj/YAEO6izfDRSJ8wCQKcY59WadtrHzEkxrZFzVEqmKO6wk1tI1yyKdvUYeAgrYUaAnXS0YjklG6n80x7Y3+ohrIRZAywXWsMiGah/NRv8Y0QAyJuRAcUQYBH7vCuWhaF+nc4B0VFyOOpJS8JKmD/vimXs0ktRMoTZwi66dwdNJ3/GH8JIWAnzpYR9htbsrsn88VxavuxWCEE3Ko5a5Qc6JIyElTDP0JoxuKM4MxbnU6Uv2yyKQGptAi1H00OYCJvByPlUU3ZHcW6AZmImorrlcX+CHeG/B2CUhQyRHR33h7TSoaCFBZXz8/L82ZfZy8qYGVWglxkvaEE/hJ76J2Sq1YiD1iEd5jsCuPcjPTR2wkBYCBNhM+Bf0IIwQ+djlDPPNJcJxd2TrRe9bHCqDNSyWFwIxxWseJ9AS01JTTqO9Gkj6/ah3KsZo6Qx09gJA2EhTISNMBLWMm58P7vQLbKFlxYvGH/nqXAaMLweNY4VNpqze8UL1EemtaRDHBQGICcn9Omcml4DSs/53sWly9OdsHU7AVC+Pn+HyXxrelej4Exg6kKldPH6vAZzzqfrrz8FKo8FoXR9Hv8Mii1m6+AFc2Vea5xxR9fX5/8fJHff8wIVKyQAAAAASUVORK5CYII="/>
+<style>
+:root{
+  --bg:#080a0e;
+  --bg2:#0c0f14;
+  --panel:#101319;
+  --panel2:#151922;
+  --panel3:#1a1f29;
+  --line:#222834;
+  --line2:#2e3542;
+  --text:#e8eef7;
+  --text2:#9aa7ba;
+  --text3:#66718a;
+  --accent:#4d8dff;
+  --accent2:#a78bfa;
+  --ok:#35d0a6;
+  --radius:10px;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{
+  background:var(--bg);color:var(--text);overflow:hidden;
+  font:13px/1.45 "Segoe UI","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  user-select:none;
+}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+input,select{font:inherit;color:inherit}
+::-webkit-scrollbar{width:9px;height:9px}
+::-webkit-scrollbar-thumb{background:#252c38;border-radius:6px;border:2px solid transparent;background-clip:padding-box}
+::-webkit-scrollbar-thumb:hover{background:#39424f;background-clip:padding-box}
+::-webkit-scrollbar-track{background:transparent}
+
+/* ============ 布局 ============ */
+.app{
+  display:grid;height:100vh;
+  grid-template-columns:248px minmax(0,1fr) 306px;
+  grid-template-rows:54px minmax(0,1fr) 152px;
+  background:
+    radial-gradient(1100px 620px at 62% -12%,rgba(77,141,255,.10),transparent 60%),
+    radial-gradient(900px 500px at 88% 110%,rgba(167,139,250,.08),transparent 60%),
+    var(--bg);
+}
+
+/* ============ 顶栏 ============ */
+.topbar{
+  grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:0 14px;
+  border-bottom:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0));
+  position:relative;z-index:20;
+}
+.brand{display:flex;align-items:center;gap:9px;padding-right:6px}
+.brand svg{width:22px;height:22px;filter:drop-shadow(0 0 8px rgba(120,180,255,.45))}
+.brand b{font-size:14px;letter-spacing:.4px;font-weight:600}
+.brand i{font-style:normal;color:var(--text3);font-size:11px;letter-spacing:.5px;margin-left:2px}
+.seg{display:flex;background:#141821;border:1px solid var(--line);border-radius:9px;padding:2px;gap:2px}
+.seg button{
+  padding:5px 14px;border-radius:7px;font-size:12.5px;color:var(--text2);
+  transition:.16s;
+}
+.seg button.on{
+  color:#fff;background:linear-gradient(180deg,#2b3446,#202836);box-shadow:0 1px 0 rgba(255,255,255,.08) inset;
+}
+.seg button:disabled{opacity:.4;cursor:not-allowed}
+.devchip{
+  display:flex;align-items:center;gap:7px;font-size:11.5px;color:var(--text2);
+  background:#12161e;border:1px solid var(--line);border-radius:8px;padding:5px 10px;
+  white-space:nowrap;max-width:260px;overflow:hidden;
+}
+.devchip b{color:#cfe0ff;font-weight:500}
+.devchip span{color:var(--text3);font-size:10.5px}
+
+/* 硬件接管按钮 */
+.hwbtn{
+  display:flex;align-items:center;gap:8px;height:30px;padding:0 13px;border-radius:8px;
+  border:1px solid #2a3547;background:#141a24;color:#c7d3e4;
+  font-size:12.5px;font-family:inherit;cursor:pointer;transition:.16s;white-space:nowrap;
+}
+.hwbtn:hover{border-color:#3a4a63;background:#1a2230}
+.hwbtn:active{transform:translateY(1px)}
+.hwbtn.on{border-color:#2f7d6b;background:linear-gradient(180deg,#12312c,#0e2622);color:#7ff0cf}
+.hwbtn.on:hover{background:linear-gradient(180deg,#153a34,#0f2b27)}
+.hwbtn.err{border-color:#7a3030;background:#2a1618;color:#ff9a9a}
+.hwbtn.busy{opacity:.72;cursor:progress}
+.hwdot{
+  width:7px;height:7px;border-radius:50%;background:#48536a;
+  box-shadow:0 0 0 3px rgba(72,83,106,.16);transition:.2s;flex:none;
+}
+.hwbtn.on .hwdot{background:#3ee0b0;box-shadow:0 0 9px #3ee0b0,0 0 0 3px rgba(62,224,176,.18)}
+.hwbtn.err .hwdot{background:#ff6b6b;box-shadow:0 0 9px #ff6b6b,0 0 0 3px rgba(255,107,107,.18)}
+.spacer{flex:1}
+.tool{display:flex;align-items:center;gap:6px}
+.ibtn{
+  width:32px;height:30px;display:grid;place-items:center;border-radius:8px;
+  border:1px solid transparent;color:var(--text2);transition:.14s;
+}
+.ibtn:hover{background:#1a2029;color:var(--text);border-color:var(--line2)}
+.ibtn:disabled{opacity:.28;cursor:default;background:none;border-color:transparent}
+.ibtn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.hdiv{width:1px;height:20px;background:var(--line2);margin:0 4px}
+.btn{
+  height:30px;padding:0 13px;border-radius:8px;font-size:12.5px;color:var(--text);
+  border:1px solid var(--line2);background:#171c25;transition:.14s;white-space:nowrap;
+}
+.btn:hover{background:#1e242f;border-color:#3a4453}
+.btn.primary{
+  background:linear-gradient(180deg,#3f7bf0,#2f63d8);border-color:#4b83f5;color:#fff;
+  box-shadow:0 2px 10px rgba(60,120,240,.28);
+}
+.btn.primary:hover{background:linear-gradient(180deg,#4b87ff,#3470e6)}
+.btn.ghost{background:transparent;border-color:var(--line)}
+.btn.block{width:100%;margin-top:10px}
+.savetag{font-size:11px;color:var(--text3);display:flex;align-items:center;gap:5px}
+.savetag .dot{width:6px;height:6px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok)}
+
+/* ============ 面板 ============ */
+.panel{
+  min-height:0;display:flex;flex-direction:column;background:var(--panel);
+  border-right:1px solid var(--line);
+}
+.panel.right{border-right:none;border-left:1px solid var(--line)}
+.ph{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:11px 13px 9px;font-size:11.5px;letter-spacing:1.2px;color:var(--text3);
+  text-transform:uppercase;
+}
+.ph b{color:var(--text2);font-weight:600;letter-spacing:.6px;text-transform:none;font-size:12.5px}
+.ph .tiny{font-size:10.5px;color:#4d5769;letter-spacing:.4px}
+.minibtn{
+  font-size:10.5px;color:#8fb4ff;border:1px solid #2c3a52;border-radius:6px;
+  padding:2px 7px;letter-spacing:0;background:#131a26;transition:.14s;
+}
+.minibtn:hover{background:#1a2434;border-color:#3f5a80;color:#cfe0ff}
+.card.wide{width:620px}
+.fxall{max-height:56vh;overflow-y:auto;padding-right:6px}
+.fxg{margin:14px 0 6px;font-size:11px;letter-spacing:.6px;color:#7fa6dd;text-transform:none}
+.fxg:first-child{margin-top:4px}
+.fxi{display:flex;align-items:baseline;gap:10px;padding:5px 0;border-bottom:1px dashed #1a202b;font-size:12px}
+.fxi b{width:96px;flex:none;color:var(--text);font-weight:500}
+.fxi span{color:var(--text3);font-size:11px;flex:1}
+.fxi em{font-style:normal;font-size:10px;padding:1px 6px;border-radius:20px;flex:none}
+.fxi em.yes{color:#8ff0cf;background:rgba(53,208,166,.12)}
+.fxi em.no{color:#8fa0b8;background:rgba(120,140,170,.12)}
+.fx-list{overflow-y:auto;padding:0 8px 8px;display:flex;flex-direction:column;gap:3px}
+.fx{
+  display:flex;align-items:center;gap:10px;padding:8px 9px;border-radius:9px;
+  border:1px solid transparent;cursor:pointer;transition:.14s;
+}
+.fx:hover{background:#161b24;border-color:var(--line)}
+.fx:active{transform:scale(.985)}
+.fx-ic{
+  width:30px;height:30px;flex:none;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(150deg,#1e2531,#151a22);border:1px solid var(--line2);
+  color:#8fb4ff;
+}
+.fx-ic svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.fx-tx{min-width:0}
+.fx-tx b{display:block;font-size:12.5px;font-weight:500;color:var(--text)}
+.fx-tx span{display:block;font-size:10.5px;color:var(--text3);margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fx .plus{margin-left:auto;color:#3d4757;font-size:15px;line-height:1}
+.fx:hover .plus{color:var(--accent)}
+
+.divider{height:1px;background:var(--line);margin:8px 13px}
+.presets{padding:0 10px 12px;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.preset{
+  padding:7px 8px;border-radius:8px;border:1px solid var(--line);background:#141922;
+  font-size:11.5px;color:var(--text2);text-align:left;transition:.14s;
+  display:flex;align-items:center;gap:6px;
+}
+.preset:hover{border-color:#3b5fa8;color:#dfe8f8;background:#172033}
+.preset .sw{width:14px;height:14px;border-radius:4px;flex:none;box-shadow:0 0 8px rgba(0,0,0,.4)}
+
+/* ============ 图层 ============ */
+.layer-list{overflow-y:auto;padding:0 8px;flex:0 0 auto;max-height:44%}
+.ly{
+  display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:8px;
+  border:1px solid transparent;margin-bottom:3px;cursor:pointer;transition:.12s;
+}
+.ly:hover{background:#161b24}
+.ly.active{background:linear-gradient(180deg,#1b2435,#161c27);border-color:#31456b}
+.eye{
+  width:15px;height:15px;flex:none;border-radius:50%;border:1.5px solid #4a5568;
+  position:relative;transition:.14s;
+}
+.eye.on{border-color:#5b9bff;background:#3f7bf0;box-shadow:0 0 9px rgba(80,150,255,.65)}
+.ly-name{flex:1;min-width:0;font-size:12px;color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ly-name small{display:block;color:var(--text3);font-size:10px;margin-top:1px}
+.ly-ops{display:flex;gap:2px;opacity:0;transition:.12s}
+.ly:hover .ly-ops,.ly.active .ly-ops{opacity:1}
+.ly-ops button{
+  width:20px;height:20px;border-radius:5px;color:var(--text3);font-size:11px;line-height:1;
+  display:grid;place-items:center;
+}
+.ly-ops button:hover{background:#232b37;color:#fff}
+.ly-ops .del:hover{background:#3a2030;color:#ff7a94}
+
+.params{
+  border-top:1px solid var(--line);padding:12px 13px 16px;overflow-y:auto;flex:1;min-height:0;
+}
+.p-title{font-size:12.5px;font-weight:600;color:var(--text);margin-bottom:2px;display:flex;align-items:baseline;gap:8px}
+.p-desc{font-size:10.5px;color:var(--text3);font-weight:400}
+.p-note{font-size:11px;color:var(--text3);line-height:1.6;margin:4px 0 2px}
+.p-row{display:flex;align-items:center;gap:10px;margin-top:11px}
+.p-row>label{width:56px;flex:none;font-size:11.5px;color:var(--text2)}
+.cwrap{display:flex;align-items:center;gap:8px;flex:1}
+.cwrap input[type=color]{
+  width:30px;height:26px;padding:0;border:1px solid var(--line2);border-radius:7px;
+  background:#0e1218;cursor:pointer;
+}
+.cwrap input[type=color]::-webkit-color-swatch-wrapper{padding:2px}
+.cwrap input[type=color]::-webkit-color-swatch{border:none;border-radius:5px}
+.cwrap span{font-size:11px;color:var(--text3);font-family:ui-monospace,Consolas,monospace}
+.rwrap{display:flex;align-items:center;gap:9px;flex:1}
+.rv{width:34px;text-align:right;font-size:11px;color:var(--text2);font-family:ui-monospace,Consolas,monospace}
+input[type=range]{
+  -webkit-appearance:none;appearance:none;flex:1;height:3px;border-radius:2px;
+  background:#2a323f;outline:none;cursor:pointer;
+}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;width:13px;height:13px;border-radius:50%;
+  background:linear-gradient(180deg,#cfe0ff,#7fb0ff);border:1px solid #4a7fe0;
+  box-shadow:0 0 8px rgba(90,150,255,.5);cursor:grab;
+}
+select{
+  background:#141922;border:1px solid var(--line2);border-radius:7px;
+  height:27px;padding:0 8px;font-size:11.5px;color:var(--text);outline:none;flex:1;cursor:pointer;
+}
+.p-actions{display:flex;gap:6px;margin-top:12px}
+.p-actions .btn{flex:1;height:28px;font-size:11.5px;padding:0}
+.empty{padding:22px 4px;text-align:center;color:var(--text3);font-size:12px;line-height:1.8}
+
+/* ============ 配色板 ============ */
+.pset{flex:1;min-width:0}
+.pal{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pal-chip{
+  position:relative;width:26px;height:26px;border-radius:7px;flex:none;
+  border:1px solid var(--line2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);
+}
+.pal-chip input{
+  position:absolute;inset:0;width:100%;height:100%;padding:0;border:none;opacity:0;cursor:pointer;
+}
+.pal-chip b{
+  position:absolute;right:-6px;top:-6px;width:14px;height:14px;border-radius:50%;z-index:2;
+  background:#2b3444;border:1px solid #3d4757;color:#c3d2e6;
+  font-size:10px;line-height:12px;text-align:center;font-weight:400;cursor:pointer;
+  opacity:0;transition:opacity .12s;
+}
+.pal-chip:hover b{opacity:1}
+.pal-add{
+  width:26px;height:26px;padding:0;flex:none;border-radius:7px;
+  border:1px dashed var(--line2);background:transparent;color:var(--text3);
+  font-size:14px;line-height:24px;cursor:pointer;
+}
+.pal-add:hover{border-color:#4a7fe0;color:#cfe0ff}
+.pal-bar{
+  height:7px;border-radius:4px;margin-top:8px;
+  border:1px solid rgba(255,255,255,.07);
+}
+.pal-pre{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.pal-pre i{
+  display:block;width:22px;height:14px;border-radius:4px;flex:none;
+  border:1px solid var(--line2);cursor:pointer;transition:transform .12s,border-color .12s;
+}
+.pal-pre i:hover{border-color:#7fb0ff;transform:translateY(-1px)}
+
+/* ============ 舞台 ============ */
+.stage{
+  min-height:0;display:flex;flex-direction:column;position:relative;overflow:hidden;
+}
+.stage::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(circle,#232a36 1px,transparent 1.2px);
+  background-size:24px 24px;
+  mask-image:radial-gradient(circle at 50% 40%,#000 30%,transparent 78%);
+  -webkit-mask-image:radial-gradient(circle at 50% 40%,#000 30%,transparent 78%);
+  opacity:.65;
+}
+.stage-toolbar{
+  display:flex;align-items:center;gap:8px;padding:9px 12px;
+  border-bottom:1px solid var(--line);position:relative;z-index:5;
+  background:rgba(10,13,18,.6);backdrop-filter:blur(6px);
+}
+.tgrp{display:flex;gap:3px;background:#12161e;border:1px solid var(--line);border-radius:9px;padding:2px}
+.tbtn{
+  width:32px;height:28px;border-radius:7px;display:grid;place-items:center;color:var(--text2);transition:.14s;
+}
+.tbtn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tbtn:hover{background:#1c232e;color:#cfdcef}
+.tbtn.on{background:linear-gradient(180deg,#2f4d86,#27406e);color:#fff;box-shadow:0 0 0 1px #3f6cbe inset}
+.brushwrap{display:flex;align-items:center;gap:7px;padding:0 4px}
+.brushwrap input[type=color]{width:28px;height:27px;padding:0;border:1px solid #3a4453;border-radius:7px;background:#0e1218;cursor:pointer}
+.brushwrap input[type=color]::-webkit-color-swatch-wrapper{padding:2px}
+.brushwrap input[type=color]::-webkit-color-swatch{border:none;border-radius:5px}
+.swatches{display:flex;gap:4px}
+.swatches i{
+  width:16px;height:16px;border-radius:5px;cursor:pointer;display:block;
+  box-shadow:0 0 0 1px rgba(255,255,255,.14) inset;transition:.12s;
+}
+.swatches i:hover{transform:scale(1.15)}
+.zoomgrp{display:flex;align-items:center;gap:2px;margin-left:auto;color:var(--text3);font-size:11px}
+.zoomgrp .ibtn{width:26px;height:26px}
+.zoomval{min-width:40px;text-align:center;font-family:ui-monospace,Consolas,monospace;font-size:11px;color:var(--text2)}
+
+.stage-view{
+  flex:1;min-height:0;overflow:auto;display:flex;padding:26px;
+  position:relative;z-index:2;
+}
+.board{
+  position:relative;margin:auto;transform-origin:center center;
+  flex:0 0 auto;
+  transition:transform .18s cubic-bezier(.3,.9,.3,1);
+}
+.plate{
+  position:absolute;inset:0;border-radius:16px;
+  background:linear-gradient(165deg,#141922,#0d1117 55%,#12161d);
+  border:1px solid #262d3a;
+  box-shadow:0 24px 60px rgba(0,0,0,.55),0 2px 0 rgba(255,255,255,.03) inset;
+}
+.key{
+  position:absolute;border-radius:6px;background:#0a0d12;
+  border:1px solid rgba(255,255,255,.075);
+  box-shadow:0 1px 2px rgba(0,0,0,.5),0 1px 0 rgba(255,255,255,.05) inset;
+  display:flex;align-items:center;justify-content:center;overflow:hidden;
+  cursor:pointer;
+}
+.key::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.02) 46%,rgba(0,0,0,.16));
+}
+.key .lbl{
+  position:relative;z-index:1;font-size:9.5px;letter-spacing:.2px;font-weight:500;
+  color:rgba(255,255,255,.78);text-shadow:0 1px 2px rgba(0,0,0,.65);pointer-events:none;
+  padding:0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.key.dark .lbl{color:rgba(6,10,16,.82);text-shadow:0 1px 0 rgba(255,255,255,.25)}
+.key.ind{border-radius:50%}
+.key.ind .lbl{display:none}
+.key.sel{
+  outline:2px solid #6ea8ff;outline-offset:1px;z-index:4;
+  box-shadow:0 0 12px rgba(90,150,255,.5),0 1px 2px rgba(0,0,0,.5);
+}
+.key.cand{
+  outline:2px dashed rgba(150,196,255,.9);outline-offset:1px;z-index:4;
+}
+.key:hover{z-index:3}
+.key:hover::after{background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,.05) 46%,rgba(0,0,0,.1))}
+.marquee{
+  position:absolute;border:1px solid #6ea8ff;background:rgba(90,150,255,.13);
+  border-radius:4px;pointer-events:none;z-index:9;
+}
+.hintbar{
+  position:absolute;left:50%;bottom:12px;transform:translateX(-50%);
+  font-size:11px;color:#4d5769;background:rgba(10,13,18,.8);border:1px solid var(--line);
+  padding:4px 12px;border-radius:20px;pointer-events:none;z-index:6;
+}
+
+/* ============ 时间轴 ============ */
+.timeline{
+  grid-column:1/-1;border-top:1px solid var(--line);display:flex;flex-direction:column;
+  background:#0b0e13;min-height:0;
+}
+.tl-bar{
+  display:flex;align-items:center;gap:10px;padding:7px 14px;
+  border-bottom:1px solid var(--line);
+}
+.transport{display:flex;align-items:center;gap:3px}
+.transport .ibtn{width:28px;height:26px}
+.play{
+  width:32px;height:26px;border-radius:7px;display:grid;place-items:center;
+  background:linear-gradient(180deg,#33405a,#262f42);border:1px solid #41506c;color:#dce8fb;
+}
+.play:hover{background:linear-gradient(180deg,#3d4c6b,#2d384e);color:#fff}
+.play svg{width:13px;height:13px;fill:currentColor;stroke:none}
+.tcode{
+  font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#b9c7dc;
+  background:#111620;border:1px solid var(--line);border-radius:7px;padding:3px 9px;
+  letter-spacing:.4px;
+}
+.tfield{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--text3)}
+.tfield input[type=number]{
+  width:52px;height:25px;background:#111620;border:1px solid var(--line);border-radius:6px;
+  padding:0 6px;font-size:11.5px;color:var(--text);outline:none;text-align:center;
+  -moz-appearance:textfield;
+}
+.tfield input[type=number]::-webkit-outer-spin-button,
+.tfield input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.chk{display:flex;align-items:center;gap:5px;font-size:11.5px;color:var(--text3);cursor:pointer}
+.chk input{accent-color:#4d8dff;width:13px;height:13px;cursor:pointer}
+.tl-main{flex:1;min-height:0;display:flex;flex-direction:column;padding:0 0 6px}
+.ruler-row{display:flex;height:24px;flex:none}
+.lane-label{
+  width:118px;flex:none;display:flex;align-items:center;padding-left:14px;
+  font-size:10.5px;color:var(--text3);letter-spacing:.6px;border-right:1px solid var(--line);
+}
+.ruler{
+  flex:1;position:relative;cursor:ew-resize;
+  background:repeating-linear-gradient(90deg,#151a23 0 1px,transparent 1px 100%);
+  background-size:calc(100%/var(--ticks,8)) 100%;
+  background-position:left bottom;
+  background-repeat:repeat-x;
+}
+.ruler .tk{position:absolute;top:0;bottom:0;width:1px;background:#1c222d}
+.ruler .tk span{
+  position:absolute;left:4px;top:5px;font-size:9.5px;color:#4a5466;
+  font-family:ui-monospace,Consolas,monospace;
+}
+#playhead{
+  position:absolute;top:0;bottom:0;width:2px;background:linear-gradient(180deg,#7fb6ff,#3f7bf0);
+  box-shadow:0 0 10px rgba(90,150,255,.8);pointer-events:none;z-index:4;
+}
+#playhead::before{
+  content:"";position:absolute;top:-1px;left:-4px;width:10px;height:7px;
+  background:#7fb6ff;clip-path:polygon(0 0,100% 0,50% 100%);
+}
+.tl-rows{flex:1;min-height:0;overflow-y:auto}
+.trow{display:flex;height:28px;align-items:stretch}
+.trow:hover .lane{background:#0e131b}
+.trow.active .lane-label{color:#9fb9e6}
+.lane{
+  flex:1;position:relative;border-top:1px solid #121821;
+}
+.bar{
+  position:absolute;top:5px;bottom:5px;left:0;right:0;border-radius:5px;
+  background:linear-gradient(180deg,rgba(77,141,255,.34),rgba(77,141,255,.14));
+  border:1px solid rgba(110,168,255,.42);
+  display:flex;align-items:center;padding:0 8px;gap:6px;overflow:hidden;
+}
+.trow.active .bar{background:linear-gradient(180deg,rgba(77,141,255,.55),rgba(77,141,255,.24));border-color:#6ea8ff}
+.bar b{font-size:10.5px;color:#d5e4ff;font-weight:500;white-space:nowrap}
+.bar .mk{height:100%;position:absolute;inset:0;opacity:.35;
+  background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.5) 0 1px,transparent 1px 26px);}
+
+/* ============ 提示 ============ */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);
+  background:#1b2230;border:1px solid #34405a;color:#dbe6f7;font-size:12px;
+  padding:9px 16px;border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.5);
+  opacity:0;pointer-events:none;transition:.25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(5,7,10,.72);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:300;
+}
+.modal.show{display:grid}
+.card{
+  width:420px;background:#111620;border:1px solid var(--line2);border-radius:14px;
+  padding:20px 22px;box-shadow:0 30px 70px rgba(0,0,0,.6);
+}
+.card h3{margin:0 0 12px;font-size:14px;font-weight:600}
+.card table{width:100%;border-collapse:collapse;font-size:12px}
+.card td{padding:5px 0;color:var(--text2);vertical-align:top}
+.card td:first-child{width:150px;color:#9fb9e6;font-family:ui-monospace,Consolas,monospace;font-size:11.5px}
+.card .btn{margin-top:14px;width:100%}
+.card .hint{
+  margin:14px 0 0;padding:10px 12px;border-radius:8px;
+  background:rgba(62,224,176,.06);border:1px solid rgba(62,224,176,.18);
+  font-size:11.5px;line-height:1.65;color:#9fd8c9;
+}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" fill="none">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#5eead4"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/>
+          </linearGradient>
+        </defs>
+        <circle cx="12" cy="12" r="9" stroke="url(#lg)" stroke-width="1.7"/>
+        <circle cx="12" cy="12" r="3.4" fill="url(#lg)"/>
+      </svg>
+      <b>Aura Studio</b><i>灯效工作台</i>
+    </div>
+
+    <div class="seg">
+      <button class="on">键盘</button>
+      <button id="otherDev" title="主板 / 内存 / 风扇支持中">其他设备</button>
+    </div>
+
+    <div class="devchip" id="devChip"></div>
+
+    <div class="spacer"></div>
+
+    <button class="hwbtn" id="hwBtn" title="接管键盘灯效：直接写入你的 ROG STRIX SCOPE II RX">
+      <span class="hwdot"></span><span id="hwText">接管键盘</span>
+    </button>
+
+    <div class="tool">
+      <button class="ibtn" id="undo" title="撤销 (Ctrl+Z)">
+        <svg viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h9a6 6 0 0 1 0 12h-3"/></svg>
+      </button>
+      <button class="ibtn" id="redo" title="重做 (Ctrl+Shift+Z)">
+        <svg viewBox="0 0 24 24"><path d="m15 14 5-5-5-5"/><path d="M20 9h-9a6 6 0 0 0 0 12h3"/></svg>
+      </button>
+      <div class="hdiv"></div>
+      <button class="btn" id="importBtn">导入</button>
+      <button class="btn primary" id="exportBtn">保存配置</button>
+      <button class="ibtn" id="helpBtn" title="快捷键">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.2a2.6 2.6 0 1 1 3.2 2.6c-.6.2-.7.7-.7 1.2"/><path d="M12 16.6h.01"/></svg>
+      </button>
+      <span class="savetag"><span class="dot"></span><span id="saveTip">已自动保存</span></span>
+    </div>
+  </header>
+
+  <!-- 左：效果库 -->
+  <aside class="panel left">
+    <div class="ph"><b>效果库</b><span class="tiny">点击添加图层</span><button class="minibtn" id="fxAll">全集</button></div>
+    <div class="fx-list" id="fxList"></div>
+    <div class="divider"></div>
+    <div class="ph"><b>场景预设</b></div>
+    <div class="presets" id="presets"></div>
+  </aside>
+
+  <!-- 中：舞台 -->
+  <main class="stage">
+    <div class="stage-toolbar">
+      <div class="tgrp">
+        <button class="tbtn on" data-tool="select" title="选择 (1)">
+          <svg viewBox="0 0 24 24"><path d="m4 3 7.5 17 2.4-6.6L20.5 11z"/></svg>
+        </button>
+        <button class="tbtn" data-tool="paint" title="画笔 (2)">
+          <svg viewBox="0 0 24 24"><path d="M14.5 3.5 20 9 9 20H4v-5z"/><path d="m12 6 6 6"/></svg>
+        </button>
+        <button class="tbtn" data-tool="erase" title="橡皮 (3)">
+          <svg viewBox="0 0 24 24"><path d="M8 20h12"/><path d="m13 3 8 8-9 9H7l-4-4z"/></svg>
+        </button>
+        <button class="tbtn" data-tool="pick" title="吸管 (4)">
+          <svg viewBox="0 0 24 24"><path d="M4 20v-4l9-9 4 4-9 9z"/><path d="m14 3 7 7-3 3-7-7z"/></svg>
+        </button>
+      </div>
+
+      <div class="brushwrap">
+        <input type="color" id="brush" value="#38e1ff"/>
+        <div class="swatches" id="swatches"></div>
+      </div>
+
+      <select id="quickSel" style="max-width:132px;flex:none">
+        <option value="">快速选区…</option>
+        <option value="all">全部按键</option>
+        <option value="main">主键区</option>
+        <option value="pad">数字小键盘</option>
+        <option value="wasd">WASD</option>
+        <option value="arrows">方向键</option>
+        <option value="none">清除选区</option>
+      </select>
+
+      <div class="zoomgrp">
+        <button class="ibtn" id="zoomOut" title="缩小">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
+        </button>
+        <span class="zoomval" id="zoomVal">100%</span>
+        <button class="ibtn" id="zoomIn" title="放大">
+          <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <button class="btn" id="fitBtn" style="height:26px;padding:0 9px;font-size:11px">适应</button>
+      </div>
+    </div>
+
+    <div class="stage-view" id="stageView">
+      <div class="board" id="board">
+        <div class="plate"></div>
+        <div class="marquee" id="marquee" hidden></div>
+      </div>
+    </div>
+    <div class="hintbar" id="hintbar">直接在键上拖就是框选多个 · 点已选中的键可反选 · 画笔可直接点涂</div>
+  </main>
+
+  <!-- 右：图层 -->
+  <aside class="panel right">
+    <div class="ph">
+      <b>图层</b>
+      <button class="btn" id="addLayer" style="height:24px;padding:0 9px;font-size:11px">+ 新建</button>
+    </div>
+    <div class="layer-list" id="layerList"></div>
+    <div class="params" id="params"></div>
+  </aside>
+
+  <!-- 底：时间轴 -->
+  <footer class="timeline">
+    <div class="tl-bar">
+      <div class="transport">
+        <button class="ibtn" id="toStart" title="回到开头">
+          <svg viewBox="0 0 24 24"><path d="M18 6v12L8 12z"/><path d="M6 5v14"/></svg>
+        </button>
+        <button class="play" id="playBtn" title="播放/暂停 (空格)">
+          <svg id="playIcon" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>
+        </button>
+        <button class="ibtn" id="toEnd" title="跳到结尾">
+          <svg viewBox="0 0 24 24"><path d="M6 6v12l10-6z"/><path d="M18 5v14"/></svg>
+        </button>
+      </div>
+      <div class="tcode" id="tcode">00:00.00</div>
+      <div class="tfield">时长 <input type="number" id="durInput" value="8" min="1" max="60" step="1">秒</div>
+      <label class="chk"><input type="checkbox" id="loopChk" checked>循环</label>
+      <div class="spacer"></div>
+      <div class="tfield" id="fpsTag" style="font-family:ui-monospace,Consolas,monospace">60 FPS</div>
+      <div class="tfield">拖动标尺可定格预览</div>
+    </div>
+    <div class="tl-main">
+      <div class="ruler-row">
+        <div class="lane-label">时间轴</div>
+        <div class="ruler" id="ruler"><div id="playhead" style="left:0"></div></div>
+      </div>
+      <div class="tl-rows" id="tlRows"></div>
+    </div>
+  </footer>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<div class="modal" id="modal">
+  <div class="card">
+    <h3>快捷键</h3>
+    <table>
+      <tr><td>1 / 2 / 3 / 4</td><td>选择 · 画笔 · 橡皮 · 吸管</td></tr>
+      <tr><td>在键上拖动</td><td>框选多个键</td></tr>
+      <tr><td>点击已选中的键</td><td>反选（从选区里去掉）</td></tr>
+      <tr><td>Shift + 框选</td><td>把框到的键追加进选区</td></tr>
+      <tr><td>Shift + 点击</td><td>加选 / 取消加选</td></tr>
+      <tr><td>A</td><td>全选</td></tr>
+      <tr><td>Esc</td><td>清除选区</td></tr>
+      <tr><td>空格</td><td>播放 / 暂停</td></tr>
+      <tr><td>Ctrl + Z</td><td>撤销</td></tr>
+      <tr><td>Ctrl + Shift + Z</td><td>重做</td></tr>
+      <tr><td>Delete</td><td>清除选中键的手绘颜色</td></tr>
+      <tr><td>[ / ]</td><td>上一帧 / 下一帧（0.1s）</td></tr>
+    </table>
+    <p class="hint">右侧「配色」最多能放 6 个颜色（+ 加、× 删，下面那排小色条是一键套用的成套配色）；「方向」有 13 种，含 <b>中间 → 左右</b>、<b>四周 → 中间</b>、<b>中心 → 四周</b>、<b>环绕旋转</b>，所有沿轴流动的效果都跟着换走向。</p>
+    <p class="hint">点右上「接管键盘」后，预览画面会实时写入你的键盘（约 25 帧/秒）。再点一次断开，或直接关闭页面，灯效就会交还系统。若提示连接失败，请确认 Armoury Crate 的 Aura 服务在运行，并用「启动工作台.bat」打开本页。</p>
+    <button class="btn primary" id="closeModal">知道了</button>
+  </div>
+</div>
+
+<div class="modal" id="fxModal">
+  <div class="card wide">
+    <h3>效果全集 · 含 Aura Creator 界面未展示的</h3>
+    <div class="fxall" id="fxAllList"></div>
+    <button class="btn primary" id="closeFxModal">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+'use strict';
+
+const $ = s => document.querySelector(s);
+const TAU = Math.PI * 2;
+const clamp = (v,a,b) => v < a ? a : v > b ? b : v;
+const fract = v => v - Math.floor(v);
+
+/* ================= 颜色工具 ================= */
+const hexCache = new Map();
+function hexRgb(h){
+  if(!h) return [0,0,0];
+  const cached = hexCache.get(h);
+  if(cached) return cached;
+  let s = String(h).trim().replace('#','');
+  if(s.length === 3) s = s[0]+s[0]+s[1]+s[1]+s[2]+s[2];
+  const n = parseInt(s,16);
+  const out = isNaN(n) ? [0,0,0] : [(n>>16)&255,(n>>8)&255,n&255];
+  hexCache.set(h,out);
+  return out;
+}
+function rgbHex(c){
+  const f = v => clamp(Math.round(v),0,255).toString(16).padStart(2,'0');
+  return '#'+f(c[0])+f(c[1])+f(c[2]);
+}
+function mixRgb(a,b,t){ return [a[0]+(b[0]-a[0])*t, a[1]+(b[1]-a[1])*t, a[2]+(b[2]-a[2])*t]; }
+function mulRgb(c,f){ return [c[0]*f,c[1]*f,c[2]*f]; }
+function hsl2rgb(h,s,l){
+  h = ((h % 360) + 360) % 360;
+  s = clamp(s,0,1); l = clamp(l,0,1);
+  const c = (1 - Math.abs(2*l-1)) * s;
+  const x = c * (1 - Math.abs((h/60) % 2 - 1));
+  const m = l - c/2;
+  let r,g,b;
+  if(h < 60){ r=c; g=x; b=0; }
+  else if(h < 120){ r=x; g=c; b=0; }
+  else if(h < 180){ r=0; g=c; b=x; }
+  else if(h < 240){ r=0; g=x; b=c; }
+  else if(h < 300){ r=x; g=0; b=c; }
+  else { r=c; g=0; b=x; }
+  return [(r+m)*255,(g+m)*255,(b+m)*255];
+}
+function luminance(c){ return (0.2126*c[0] + 0.7152*c[1] + 0.0722*c[2]) / 255; }
+function hash1(n){ const v = Math.sin(n*127.1 + 311.7) * 43758.5453; return v - Math.floor(v); }
+
+/* ================= 效果定义 ================= */
+/* 方向：所有沿轴流动的效果共用这一套，所以换方向 = 换整套动画的空间走向 */
+const DIRS = [
+  ['lr',    '左 → 右'],
+  ['rl',    '右 → 左'],
+  ['tb',    '上 → 下'],
+  ['bt',    '下 → 上'],
+  ['outx',  '中间 → 左右'],
+  ['inx',   '左右 → 中间'],
+  ['outy',  '中间 → 上下'],
+  ['iny',   '上下 → 中间'],
+  ['out',   '中心 → 四周'],
+  ['in',    '四周 → 中心'],
+  ['diag',  '左上 → 右下'],
+  ['rdiag', '右上 → 左下'],
+  ['angle', '环绕旋转']
+];
+const DIR_IDS = DIRS.map(function(d){ return d[0]; });
+
+const FX_DEF = {
+  static:    { name:'恒亮',    desc:'均匀稳定的纯色',   params:{ palette:['#35e0ff'] } },
+  gradient:  { name:'渐变',    desc:'多色按方向铺开',   params:{ palette:['#a78bfa','#22d3ee'], dir:'lr' } },
+  breathing: { name:'呼吸',    desc:'明暗缓入缓出',     params:{ palette:['#3d8bff','#050a14'], dir:'lr', speed:0.45 } },
+  wave:      { name:'波浪',    desc:'波峰顺着方向扫过', params:{ palette:['#08131f','#22d3ee'], dir:'lr', speed:0.5, repeat:2.4 } },
+  comet:     { name:'彗星',    desc:'单条拖尾划过',     params:{ palette:['#ffffff'], dir:'lr', speed:0.7, tail:4 } },
+  multicomet:{ name:'多彗星',  desc:'数条光点互相追逐', params:{ palette:['#ffffff','#f0abfc'], dir:'lr', speed:0.8, count:3, tail:3 } },
+  bounce:    { name:'往返',    desc:'光点撞边反弹',     params:{ palette:['#7dd3fc'], dir:'lr', speed:0.8, tail:4 } },
+  marquee:   { name:'跑马灯',  desc:'等宽色带滚动',     params:{ palette:['#ff5f6d','#fbbf24','#22d3ee'], dir:'lr', speed:0.35, bands:3 } },
+  meteor:    { name:'流星雨',  desc:'随机竖条下落',     params:{ palette:['#e0f2ff'], dir:'tb', speed:0.6, count:6, tail:5 } },
+  ripple:    { name:'涟漪',    desc:'一圈圈向外扩散',   params:{ palette:['#070b12','#a78bfa'], dir:'out', speed:0.6, repeat:2 } },
+  pulse:     { name:'脉冲',    desc:'单个冲击波扩散',   params:{ palette:['#000000','#7dd3fc'], dir:'out', speed:0.9 } },
+  rainbow:   { name:'彩虹',    desc:'七彩顺次流动',     params:{ dir:'lr', speed:0.25, repeat:1, sat:0.95 } },
+  cycle:     { name:'彩色循环',desc:'整体颜色整体旋转', params:{ palette:['#ff5f6d','#fbbf24','#22d3ee','#a78bfa'], speed:0.2, mode:'palette' } },
+  aurora:    { name:'极光',    desc:'多色柔和漂移',     params:{ palette:['#22d3ee','#35d0a6','#a78bfa'], dir:'diag', speed:0.28 } },
+  rays:      { name:'光轮',    desc:'绕中心旋转的光带', params:{ palette:['#000000','#35e0ff'], speed:0.3, spokes:3 } },
+  checker:   { name:'棋盘',    desc:'交错方格轮流亮',   params:{ palette:['#0b1220','#22d3ee'], speed:1, cell:2 } },
+  flash:     { name:'闪烁',    desc:'规律爆闪',         params:{ palette:['#ff5f6d'], speed:1.2, duty:0.45 } },
+  sparkle:   { name:'星火',    desc:'按键随机点亮',     params:{ palette:['#fbbf24'], speed:1.4 } }
+};
+
+const PARAM_META = {
+  palette:{ t:'palette', label:'配色' },
+  dir:    { t:'select',  label:'方向', opts: DIRS },
+  speed:  { t:'range',   label:'速度', min:0.05, max:3, step:0.05 },
+  repeat: { t:'range',   label:'密度', min:0.25, max:8, step:0.25 },
+  tail:   { t:'range',   label:'拖尾', min:0.5, max:12, step:0.5 },
+  count:  { t:'range',   label:'数量', min:1, max:8, step:1 },
+  bands:  { t:'range',   label:'色带', min:1, max:6, step:1 },
+  spokes: { t:'range',   label:'光条', min:2, max:12, step:1 },
+  cell:   { t:'range',   label:'格宽', min:1, max:6, step:1 },
+  duty:   { t:'range',   label:'占空比', min:0.1, max:0.95, step:0.05 },
+  sat:    { t:'range',   label:'饱和度', min:0, max:1, step:0.05 },
+  mode:   { t:'select',  label:'循环', opts:[['palette','按配色循环'],['hue','色相旋转'],['both','两者混合']] }
+};
+
+/* 一键套用的成套调色板 */
+const PAL_PRESETS = [
+  { name:'赛博', c:['#7c3aed','#2b6cff','#22d3ee'] },
+  { name:'落日', c:['#ff7a18','#ff2d55','#ffd166'] },
+  { name:'森林', c:['#0b3d2e','#35d0a6','#d9f99d'] },
+  { name:'冰蓝', c:['#0b1220','#1e6bff','#8be9ff'] },
+  { name:'岩浆', c:['#12040a','#ff2d55','#ffb703'] },
+  { name:'彩虹', c:['#ff3b30','#ff9500','#ffe000','#34c759','#0a84ff','#bf5af2'] },
+  { name:'黑白', c:['#050608','#8a94a6','#ffffff'] }
+];
+
+const ICONS = {
+  static:  '<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/>',
+  breathing:'<path d="M3 12c2.6 0 2.6-6 5.2-6S10.8 18 13.4 18 16 12 18.6 12 21 12 21 12"/>',
+  gradient:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M8 5v14M13 5v14M18 5v14"/>',
+  rainbow:'<path d="M3 17a9 9 0 0 1 18 0"/><path d="M6.5 17a5.5 5.5 0 0 1 11 0"/><path d="M10 17a2 2 0 0 1 4 0"/>',
+  cycle:   '<path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v4h-4"/>',
+  wave:    '<path d="M3 14c3 0 3-4 6-4s3 4 6 4 3-4 6-4"/><path d="M3 9c3 0 3-4 6-4"/>',
+  comet:   '<circle cx="17" cy="8" r="3"/><path d="M14 10 4 20"/><path d="M11 13 6 18"/>',
+  multicomet:'<circle cx="18" cy="6" r="2.2"/><path d="M16 8 12 12"/><circle cx="13" cy="13" r="2.2"/><path d="M11 15 6 20"/><path d="M4 12h5M4 16h4"/>',
+  bounce:  '<path d="M3 16c2 0 3-9 5.5-9S11 19 13.5 19 16 8 18 8h3"/><circle cx="20" cy="8" r="1.6" fill="currentColor" stroke="none"/>',
+  marquee: '<rect x="2.5" y="8" width="19" height="8" rx="2"/><path d="M8 8v8M13 8v8M18 8v8"/>',
+  meteor:  '<path d="M14 5v8M11 7v6M8 9v4"/><circle cx="16.5" cy="6" r="2.4"/>',
+  pulse:   '<circle cx="12" cy="12" r="2"/><circle cx="12" cy="12" r="5.2" opacity=".6"/><circle cx="12" cy="12" r="8.6" opacity=".3"/>',
+  ripple:  '<circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="12" r="5.6"/><circle cx="12" cy="12" r="9"/>',
+  aurora:  '<path d="M2.5 17c4-11 6 4 9-2s5 6 9-5"/><path d="M2.5 20c4-9 6 3 9-2s5 5 9-4" opacity=".45"/>',
+  rays:    '<circle cx="12" cy="12" r="2"/><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4M6 6l2.6 2.6M15.4 15.4 18 18M18 6l-2.6 2.6M8.6 15.4 6 18"/>',
+  checker: '<path d="M3 3h6v6H3zM15 3h6v6h-6zM9 9h6v6H9zM3 15h6v6H3zM15 15h6v6h-6z"/>',
+  flash:   '<path d="M13 3 5 14h6l-1 7 8-11h-6z"/>',
+  sparkle: '<path d="M12 3v5M12 16v5M3 12h5M16 12h5"/><path d="m6.5 6.5 3 3M14.5 14.5l3 3M17.5 6.5l-3 3M9.5 14.5l-3 3"/>',
+  manual:  '<path d="M14.5 3.5 20 9 9 20H4v-5z"/><path d="m12 6 6 6"/>'
+};
+
+/* ================= 键盘布局（取自本机 Aura Creator 设备表） ================= */
+const DEVICE_INFO = { model: 'ROG STRIX SCOPE II RX', vidpid: '0B051AB5', leds: 111, csv: 'ROG STRIX SCOPE II RX_US' };
+
+const DEV_DATA = [{"i":0,"x":279,"y":295,"w":89,"h":101,"n":"ESC"},{"i":3,"x":553,"y":295,"w":89,"h":101,"n":"F1"},{"i":4,"x":691,"y":295,"w":89,"h":101,"n":"F2"},{"i":5,"x":827,"y":295,"w":89,"h":101,"n":"F3"},{"i":6,"x":962,"y":295,"w":89,"h":101,"n":"F4"},{"i":8,"x":1172,"y":295,"w":89,"h":101,"n":"F5"},{"i":9,"x":1309,"y":295,"w":89,"h":101,"n":"F6"},{"i":10,"x":1440,"y":295,"w":89,"h":101,"n":"F7"},{"i":11,"x":1577,"y":295,"w":89,"h":101,"n":"F8"},{"i":12,"x":1780,"y":295,"w":89,"h":101,"n":"F9"},{"i":13,"x":1920,"y":295,"w":89,"h":101,"n":"F10"},{"i":14,"x":2057,"y":295,"w":89,"h":101,"n":"F11"},{"i":15,"x":2197,"y":295,"w":89,"h":101,"n":"F12"},{"i":16,"x":2368,"y":295,"w":89,"h":101,"n":"PRINT"},{"i":17,"x":2504,"y":295,"w":89,"h":101,"n":"SCROLL"},{"i":18,"x":2644,"y":295,"w":89,"h":101,"n":"PAUSE"},{"i":20,"x":2946,"y":307,"w":137,"h":91,"n":"ROG Logo"},{"i":23,"x":279,"y":489,"w":89,"h":101,"n":"TLIDE"},{"i":25,"x":417,"y":489,"w":89,"h":101,"n":"1"},{"i":26,"x":554,"y":489,"w":89,"h":101,"n":"2"},{"i":27,"x":692,"y":489,"w":89,"h":101,"n":"3"},{"i":28,"x":829,"y":489,"w":89,"h":101,"n":"4"},{"i":29,"x":967,"y":489,"w":89,"h":101,"n":"5"},{"i":30,"x":1101,"y":489,"w":89,"h":101,"n":"6"},{"i":31,"x":1239,"y":489,"w":89,"h":101,"n":"7"},{"i":32,"x":1374,"y":489,"w":89,"h":101,"n":"8"},{"i":33,"x":1512,"y":489,"w":89,"h":101,"n":"9"},{"i":34,"x":1650,"y":489,"w":89,"h":101,"n":"0"},{"i":35,"x":1787,"y":489,"w":89,"h":101,"n":"NEG"},{"i":36,"x":1920,"y":489,"w":89,"h":101,"n":"EQUATION"},{"i":38,"x":2059,"y":489,"w":227,"h":101,"n":"BACKSPACE"},{"i":39,"x":2368,"y":489,"w":89,"h":101,"n":"INSERT"},{"i":40,"x":2504,"y":489,"w":89,"h":101,"n":"HOME"},{"i":41,"x":2641,"y":489,"w":89,"h":101,"n":"PGUP"},{"i":42,"x":2812,"y":489,"w":89,"h":101,"n":"NUM_LOCK"},{"i":43,"x":2952,"y":489,"w":89,"h":101,"n":"NUM_DIV"},{"i":44,"x":3088,"y":489,"w":89,"h":101,"n":"NUM_STAR"},{"i":45,"x":3224,"y":489,"w":89,"h":101,"n":"NUM_NEG"},{"i":46,"x":279,"y":626,"w":157,"h":101,"n":"TAB"},{"i":48,"x":486,"y":626,"w":89,"h":101,"n":"Q"},{"i":49,"x":623,"y":626,"w":89,"h":101,"n":"W"},{"i":50,"x":760,"y":626,"w":89,"h":101,"n":"E"},{"i":51,"x":897,"y":626,"w":89,"h":101,"n":"R"},{"i":52,"x":1034,"y":626,"w":89,"h":101,"n":"T"},{"i":53,"x":1171,"y":626,"w":89,"h":101,"n":"Y"},{"i":54,"x":1308,"y":626,"w":89,"h":101,"n":"U"},{"i":55,"x":1445,"y":626,"w":89,"h":101,"n":"I"},{"i":56,"x":1581,"y":626,"w":89,"h":101,"n":"O"},{"i":57,"x":1719,"y":626,"w":89,"h":101,"n":"P"},{"i":58,"x":1853,"y":626,"w":89,"h":101,"n":"L_BRACKETS"},{"i":59,"x":1987,"y":626,"w":89,"h":101,"n":"R_BRACKETS"},{"i":61,"x":2125,"y":626,"w":161,"h":101,"n":"BACKSLASH"},{"i":62,"x":2368,"y":626,"w":89,"h":101,"n":"DEL"},{"i":63,"x":2504,"y":626,"w":89,"h":101,"n":"END"},{"i":64,"x":2644,"y":626,"w":89,"h":101,"n":"PGDN"},{"i":65,"x":2812,"y":626,"w":89,"h":101,"n":"NUM_7"},{"i":66,"x":2952,"y":626,"w":89,"h":101,"n":"NUM_8"},{"i":67,"x":3088,"y":626,"w":89,"h":101,"n":"NUM_9"},{"i":68,"x":3224,"y":626,"w":89,"h":238,"n":"NUM_PLUS"},{"i":69,"x":279,"y":763,"w":193,"h":101,"n":"CAP"},{"i":71,"x":520,"y":763,"w":89,"h":101,"n":"A"},{"i":72,"x":658,"y":763,"w":89,"h":101,"n":"S"},{"i":73,"x":795,"y":763,"w":89,"h":101,"n":"D"},{"i":74,"x":932,"y":763,"w":89,"h":101,"n":"F"},{"i":75,"x":1069,"y":763,"w":89,"h":101,"n":"G"},{"i":76,"x":1207,"y":763,"w":89,"h":101,"n":"H"},{"i":77,"x":1344,"y":763,"w":89,"h":101,"n":"J"},{"i":78,"x":1481,"y":763,"w":89,"h":101,"n":"K"},{"i":79,"x":1618,"y":763,"w":89,"h":101,"n":"L"},{"i":80,"x":1753,"y":763,"w":89,"h":101,"n":"SEMICOLON"},{"i":81,"x":1889,"y":763,"w":89,"h":101,"n":"APOSTROPHE"},{"i":83,"x":-1,"y":-1,"w":0,"h":0,"n":"IND"},{"i":84,"x":2022,"y":763,"w":264,"h":101,"n":"ENTER"},{"i":85,"x":-1,"y":-1,"w":0,"h":0,"n":"IND"},{"i":86,"x":-1,"y":-1,"w":0,"h":0,"n":"IND"},{"i":87,"x":-1,"y":-1,"w":0,"h":0,"n":"IND"},{"i":88,"x":2812,"y":763,"w":89,"h":101,"n":"NUM_4"},{"i":89,"x":2952,"y":763,"w":89,"h":101,"n":"NUM_5"},{"i":90,"x":3088,"y":763,"w":89,"h":101,"n":"NUM_6"},{"i":92,"x":279,"y":900,"w":261,"h":101,"n":"L_SHIFT"},{"i":94,"x":589,"y":900,"w":89,"h":102,"n":"Z"},{"i":95,"x":726,"y":900,"w":89,"h":102,"n":"X"},{"i":96,"x":863,"y":900,"w":89,"h":102,"n":"C"},{"i":97,"x":1000,"y":900,"w":89,"h":102,"n":"V"},{"i":98,"x":1136,"y":900,"w":89,"h":102,"n":"B"},{"i":99,"x":1272,"y":900,"w":89,"h":102,"n":"N"},{"i":100,"x":1410,"y":900,"w":89,"h":102,"n":"M"},{"i":101,"x":1547,"y":900,"w":89,"h":102,"n":"COMMA"},{"i":102,"x":1682,"y":900,"w":89,"h":102,"n":"DOT"},{"i":103,"x":1820,"y":900,"w":89,"h":102,"n":"SLASH"},{"i":107,"x":1954,"y":900,"w":332,"h":102,"n":"R_SHIFT"},{"i":109,"x":2506,"y":900,"w":89,"h":102,"n":"UP_ARROW"},{"i":111,"x":2812,"y":900,"w":89,"h":101,"n":"NUM_1"},{"i":112,"x":2952,"y":900,"w":89,"h":101,"n":"NUM_2"},{"i":113,"x":3088,"y":900,"w":89,"h":101,"n":"NUM_3"},{"i":114,"x":3224,"y":900,"w":89,"h":238,"n":"NUM_ENTER"},{"i":115,"x":279,"y":1037,"w":131,"h":101,"n":"L_CTRL"},{"i":116,"x":450,"y":1037,"w":131,"h":102,"n":"L_WIN"},{"i":117,"x":623,"y":1037,"w":131,"h":102,"n":"L_ALT"},{"i":120,"x":789,"y":1037,"w":821,"h":102,"n":"SPACE","m":[120,121,122]},{"i":124,"x":1647,"y":1037,"w":125,"h":102,"n":"R_ALT"},{"i":126,"x":1818,"y":1037,"w":125,"h":102,"n":"FN"},{"i":127,"x":1989,"y":1037,"w":125,"h":102,"n":"APP"},{"i":130,"x":2161,"y":1037,"w":125,"h":102,"n":"R_CTRL"},{"i":131,"x":2368,"y":1037,"w":89,"h":101,"n":"L_ARROW"},{"i":132,"x":2506,"y":1037,"w":89,"h":101,"n":"DN_ARROW"},{"i":133,"x":2641,"y":1037,"w":89,"h":101,"n":"R_ARROW"},{"i":134,"x":2812,"y":1037,"w":227,"h":101,"n":"NUM_0"},{"i":136,"x":3088,"y":1037,"w":89,"h":101,"n":"NUM_DOT"}];
+
+const U = 46;                  // 1u 像素
+const PITCH = 137;             // 设备表中 1u = 137 像素
+const S = U / PITCH;
+const PAD = 22;
+const CAP_X = 19, CAP_Y = 18;  // 灯珠区域外扩成键帽
+const DEV_X0 = 279, DEV_Y0 = 295;
+
+const LABELS = {
+  ESC: 'Esc', TLIDE: '`', NEG: '-', EQUATION: '=', L_BRACKETS: '[', R_BRACKETS: ']',
+  BACKSLASH: '\\', SEMICOLON: ';', APOSTROPHE: "'", COMMA: ',', DOT: '.', SLASH: '/',
+  PRINT: 'PrtSc', SCROLL: 'ScrLk', PAUSE: 'Pause', INSERT: 'Ins', DEL: 'Del',
+  HOME: 'Home', END: 'End', PGUP: 'PgUp', PGDN: 'PgDn',
+  UP_ARROW: '↑', DN_ARROW: '↓', L_ARROW: '←', R_ARROW: '→',
+  NUM_LOCK: 'Num', NUM_DIV: '/', NUM_STAR: '*', NUM_NEG: '-', NUM_PLUS: '+',
+  NUM_DOT: '.', NUM_ENTER: 'Enter',
+  CAP: 'Caps', L_SHIFT: 'Shift', R_SHIFT: 'Shift', L_CTRL: 'Ctrl', R_CTRL: 'Ctrl',
+  L_WIN: 'Win', L_ALT: 'Alt', R_ALT: 'Alt', FN: 'Fn', APP: 'Menu',
+  'ROG Logo': 'ROG', BACKSPACE: 'Bksp', SPACE: '', TAB: 'Tab', ENTER: 'Enter'
+};
+
+function labelOf(n){
+  if(LABELS[n] !== undefined) return LABELS[n];
+  if(n.indexOf('NUM_') === 0) return n.slice(4);
+  return n;
+}
+
+function buildKeys(){
+  const out = [];
+  DEV_DATA.forEach(function(d){
+    if(d.n === 'IND') return;
+    const g = d.n === 'ROG Logo' ? 'logo' : (d.x < 2340 ? 'main' : (d.x < 2800 ? 'nav' : 'pad'));
+    out.push({
+      label: labelOf(d.n),
+      x: (d.x - DEV_X0) * S,
+      y: (d.y - DEV_Y0) * S,
+      w: (d.w + CAP_X * 2) * S - 3,
+      h: (d.h + CAP_Y * 2) * S - 3,
+      g: g,
+      key: d.n,
+      leds: d.m ? [d.i].concat(d.m) : [d.i]
+    });
+  });
+  DEV_DATA.filter(function(d){ return d.n === 'IND'; }).forEach(function(d, i){
+    out.push({
+      label: '', x: 560 + i * 27, y: (440 - DEV_Y0) * S,
+      w: 16, h: 16, g: 'ind', key: 'IND', leds: [d.i], ind: true
+    });
+  });
+  return out;
+}
+
+const KEYS = buildKeys();
+let TOTAL_W = 0, TOTAL_H = 0;
+KEYS.forEach(function(k){
+  TOTAL_W = Math.max(TOTAL_W, k.x + k.w);
+  TOTAL_H = Math.max(TOTAL_H, k.y + k.h);
+});
+
+
+/* ================= 状态 ================= */
+const STORE_KEY = 'auraStudio.v2';
+let uid = 0;
+const nextId = function(){ uid++; return 'l' + uid + '_' + Math.random().toString(36).slice(2,6); };
+
+const state = {
+  layers: [],
+  activeId: null,
+  sel: [],
+  tool: 'select',
+  brush: '#38e1ff',
+  recent: ['#38e1ff','#3d8bff','#a78bfa','#ff5f6d','#fbbf24','#35d0a6'],
+  duration: 8,
+  loop: true,
+  playing: true,
+  offset: 0,
+  zoom: 1,
+  autoFit: true
+};
+
+let dirty = true;
+let lastPaintT = -1;
+let undoStack = [];
+let redoStack = [];
+
+const DEFAULT_BLEND = { comet: 'add', sparkle: 'add', flash: 'add' };
+
+function newLayer(type, mask){
+  const def = FX_DEF[type];
+  const L = {
+    id: nextId(),
+    type: type,
+    on: true,
+    mask: mask || 'all',
+    opacity: 1,
+    blend: DEFAULT_BLEND[type] || 'normal',
+    params: def ? JSON.parse(JSON.stringify(def.params)) : {}
+  };
+  if(type === 'manual') L.colors = {};
+  return L;
+}
+
+/* ================= 预设 ================= */
+const PRESETS = [
+  { name:'赛博夜', sw:'linear-gradient(135deg,#a78bfa,#22d3ee)', build:function(){
+      const a = newLayer('gradient'); a.params.palette = ['#7c3aed','#2b6cff','#0ea5e9']; a.params.dir = 'diag';
+      const b = newLayer('comet');    b.params.palette = ['#e0f2ff']; b.params.speed = 0.55; b.params.dir = 'lr'; b.opacity = 0.9;
+      return [b, a];
+    } },
+  { name:'极光呼吸', sw:'linear-gradient(135deg,#22d3ee,#35d0a6)', build:function(){
+      const a = newLayer('breathing'); a.params.palette = ['#2dd4bf','#0e7490','#04121a']; a.params.speed = 0.32; a.params.dir = 'out';
+      const b = newLayer('rainbow');   b.params.speed = 0.12; b.params.sat = 0.85; b.on = false;
+      return [b, a];
+    } },
+  { name:'霓虹脉冲', sw:'linear-gradient(135deg,#ff5f6d,#fbbf24)', build:function(){
+      const a = newLayer('cycle'); a.params.palette = ['#ff5f6d','#ff9f1c','#fbbf24','#a78bfa']; a.params.speed = 0.18; a.params.mode = 'palette';
+      const b = newLayer('flash'); b.params.palette = ['#ffffff']; b.params.speed = 1.1; b.params.duty = 0.2; b.opacity = 0.55; b.blend = 'add';
+      return [b, a];
+    } },
+  { name:'星火黑金', sw:'linear-gradient(135deg,#fbbf24,#7c5cff)', build:function(){
+      const a = newLayer('static');  a.params.palette = ['#1a1408'];
+      const b = newLayer('sparkle'); b.params.palette = ['#fbbf24']; b.params.speed = 1.6; b.mask = 'all';
+      return [b, a];
+    } },
+  { name:'双子流星', sw:'linear-gradient(135deg,#7dd3fc,#f0abfc)', build:function(){
+      const a = newLayer('static');      a.params.palette = ['#05070c'];
+      const b = newLayer('multicomet');  b.params.palette = ['#7dd3fc','#f0abfc','#ffffff']; b.params.count = 3; b.params.speed = 0.9; b.params.tail = 4;
+      return [b, a];
+    } },
+  { name:'中开涟漪', sw:'radial-gradient(circle,#a78bfa,#0b1020)', build:function(){
+      const a = newLayer('ripple'); a.params.palette = ['#0b1020','#a78bfa','#22d3ee']; a.params.dir = 'out'; a.params.repeat = 2; a.params.speed = 0.55;
+      return [a];
+    } }
+];
+
+/* ================= 构建键盘 DOM ================= */
+const board = $('#board');
+const stageView = $('#stageView');
+const marquee = $('#marquee');
+const BOARD_W = TOTAL_W + PAD * 2;
+const BOARD_H = TOTAL_H + PAD * 2;
+board.style.width = BOARD_W + 'px';
+board.style.height = BOARD_H + 'px';
+
+KEYS.forEach(function(k, i){
+  k.id = 'k' + i;
+  k.nx = clamp((k.x + k.w/2) / TOTAL_W, 0, 1);
+  k.ny = clamp((k.y + k.h/2) / TOTAL_H, 0, 1);
+  k.i = i;
+
+  const el = document.createElement('div');
+  el.className = k.ind ? 'key ind' : 'key';
+  el.dataset.id = k.id;
+  el.style.left = (PAD + k.x) + 'px';
+  el.style.top = (PAD + k.y) + 'px';
+  el.style.width = k.w + 'px';
+  el.style.height = k.h + 'px';
+  el.innerHTML = '<span class="lbl">' + k.label + '</span>';
+  board.appendChild(el);
+  k.el = el;
+});
+const keyById = {};
+KEYS.forEach(function(k){ keyById[k.id] = k; });
+
+/* ================= 渲染：灯效 ================= */
+/* 键区宽高比：让"径向"类方向在视觉上是正圆而不是压扁的椭圆 */
+const AR = (TOTAL_W || 1) / (TOTAL_H || 1);
+const RMAX = Math.hypot(0.5 * AR, 0.5);
+
+/* 把键位映射成 0..1 的"进度值"，不同方向只是换一个投影轴 */
+function dirU(k, dir){
+  const cx = k.nx - 0.5, cy = k.ny - 0.5;
+  switch(dir){
+    case 'rl':   return 1 - k.nx;
+    case 'tb':   return k.ny;
+    case 'bt':   return 1 - k.ny;
+    case 'outx': return clamp(Math.abs(cx) * 2, 0, 1);
+    case 'inx':  return 1 - clamp(Math.abs(cx) * 2, 0, 1);
+    case 'outy': return clamp(Math.abs(cy) * 2, 0, 1);
+    case 'iny':  return 1 - clamp(Math.abs(cy) * 2, 0, 1);
+    case 'out':  return clamp(Math.hypot(cx * AR, cy) / RMAX, 0, 1);
+    case 'in':   return 1 - clamp(Math.hypot(cx * AR, cy) / RMAX, 0, 1);
+    case 'diag': return clamp((k.nx + k.ny) / 2, 0, 1);
+    case 'rdiag':return clamp(((1 - k.nx) + k.ny) / 2, 0, 1);
+    case 'angle':return fract((Math.atan2(cy, cx * AR) + Math.PI) / TAU);
+  }
+  return k.nx;
+}
+function dirVert(dir){ return dir === 'tb' || dir === 'bt' || dir === 'outy' || dir === 'iny'; }
+
+/* 配色：最少 1 个、最多 6 个色标；旧工程里的 color1/color2 自动归并进来 */
+function palOf(p){
+  p = p || {};
+  if(p.palette && p.palette.length) return p.palette;
+  const a = [];
+  if(p.color1) a.push(p.color1);
+  if(p.color2) a.push(p.color2);
+  return a.length ? a : ['#35e0ff'];
+}
+function palGrad(list, u){            // 夹取式：首色 → 末色铺满，不循环
+  const L = list.length;
+  if(L === 1) return hexRgb(list[0]);
+  const f = clamp(u, 0, 1) * (L - 1);
+  const i = Math.floor(f);
+  return mixRgb(hexRgb(list[i]), hexRgb(list[Math.min(i + 1, L - 1)]), f - i);
+}
+function palLoop(list, u){            // 循环式：首尾相接，适合流动
+  const L = list.length;
+  if(L === 1) return hexRgb(list[0]);
+  const f = fract(u) * L;
+  const i = Math.floor(f);
+  return mixRgb(hexRgb(list[i % L]), hexRgb(list[(i + 1) % L]), f - i);
+}
+
+function fxColor(type, p, t, k){
+  p = p || {};
+  const P = palOf(p);
+  const u = dirU(k, p.dir || 'lr');
+  const sp = p.speed == null ? 0.5 : p.speed;
+
+  switch(type){
+    case 'static':
+      return hexRgb(P[0]);
+
+    case 'gradient':
+      return palGrad(P, u);
+
+    case 'breathing': {
+      const s = 0.5 - 0.5 * Math.cos(t * sp * TAU);
+      const c = palGrad(P, s);
+      const f = 0.16 + 0.84 * s;      // 无论配色多亮，都保留明暗起伏
+      return [c[0] * f, c[1] * f, c[2] * f];
+    }
+
+    case 'wave': {
+      const n = p.repeat == null ? 2.4 : p.repeat;
+      const v = 0.5 + 0.5 * Math.sin(u * n * TAU - t * sp * TAU);
+      return palGrad(P, v);
+    }
+
+    case 'ripple': {
+      const n = p.repeat == null ? 2 : p.repeat;
+      const v = 0.5 + 0.5 * Math.sin(u * n * TAU - t * sp * TAU);
+      return palGrad(P, v * v);
+    }
+
+    case 'pulse': {
+      const d = Math.abs(u - fract(t * sp));
+      const v = Math.pow(Math.max(0, 1 - d / 0.2), 1.8);
+      return palGrad(P, v);
+    }
+
+    case 'comet': {
+      const w = 0.03 * (p.tail == null ? 4 : p.tail);
+      const pos = fract(t * sp * 0.45);
+      let d = Math.abs(u - pos);
+      d = Math.min(d, 1 - d);
+      const v = Math.pow(Math.max(0, 1 - d / w), 1.8);
+      const base = palLoop(P, t * sp * 0.5);
+      return mulRgb(mixRgb(base, [255, 255, 255], clamp(v, 0, 1) * 0.6), v);
+    }
+
+    case 'multicomet': {
+      const w = 0.03 * (p.tail == null ? 3 : p.tail);
+      const n = Math.max(1, Math.round(p.count || 3));
+      let v = 0;
+      for(let i = 0; i < n; i++){
+        const pos = fract(t * sp * 0.45 + i / n);
+        let d = Math.abs(u - pos);
+        d = Math.min(d, 1 - d);
+        const vv = Math.pow(Math.max(0, 1 - d / w), 1.8);
+        if(vv > v) v = vv;
+      }
+      const base = palLoop(P, t * sp * 0.5);
+      return mulRgb(mixRgb(base, [255, 255, 255], clamp(v, 0, 1) * 0.55), v);
+    }
+
+    case 'bounce': {
+      const w = 0.03 * (p.tail == null ? 4 : p.tail);
+      const pos = Math.abs(fract(t * sp * 0.3) * 2 - 1);
+      const d = Math.abs(u - pos);
+      const v = Math.pow(Math.max(0, 1 - d / w), 1.6);
+      const base = palLoop(P, t * sp * 0.35);
+      return mulRgb(mixRgb(base, [255, 255, 255], clamp(v, 0, 1) * 0.5), v);
+    }
+
+    case 'marquee': {
+      const n = Math.max(1, Math.round(p.bands || 3));
+      const L = P.length;
+      const seg = Math.floor(clamp(u, 0, 0.9999) * n);
+      const sh = Math.floor(t * sp * 4);
+      return hexRgb(P[((seg - sh) % L + L) % L]);
+    }
+
+    case 'meteor': {
+      const w = 0.05 * (p.tail == null ? 5 : p.tail);   // 沿方向轴的拖尾长度
+      const n = Math.max(1, Math.round(p.count || 6));
+      const vert = dirVert(p.dir || 'tb');
+      const pc = vert ? k.nx : k.ny;
+      let v = 0;
+      for(let i = 0; i < n; i++){
+        const lane = hash1(i * 9.13);
+        const lf = 1 - Math.abs(pc - lane) / 0.085;    // 光柱横向宽度
+        if(lf <= 0) continue;
+        const pos = fract(t * sp + hash1(i * 4.7));
+        let d = Math.abs(u - pos);
+        d = Math.min(d, 1 - d);
+        const vv = Math.pow(Math.max(0, 1 - d / w), 1.6) * lf;
+        if(vv > v) v = vv;
+      }
+      const base = palLoop(P, t * sp * 0.4);
+      return mulRgb(mixRgb(base, [255, 255, 255], clamp(v, 0, 1) * 0.45), clamp(v * 1.2, 0, 1));
+    }
+
+    case 'rainbow': {
+      const n = p.repeat == null ? 1 : p.repeat;
+      return hsl2rgb(u * 300 * n + t * sp * 120, p.sat == null ? 0.95 : p.sat, 0.52);
+    }
+
+    case 'cycle': {
+      const mode = p.mode || 'palette';
+      const pal = palLoop(P, t * sp);
+      if(mode === 'hue') return hsl2rgb(t * sp * 150, 0.92, 0.52);
+      if(mode === 'both') return mixRgb(pal, hsl2rgb(t * sp * 150, 0.92, 0.56), 0.5);
+      return pal;
+    }
+
+    case 'aurora': {
+      const v = u + Math.sin(k.ny * 5 + t * sp * TAU) * 0.12;
+      return palLoop(P, v * 0.75 + t * sp * 0.3);
+    }
+
+    case 'rays': {
+      const n = Math.max(2, Math.round(p.spokes || 3));
+      const a = dirU(k, 'angle');
+      const v = 0.5 + 0.5 * Math.cos(a * TAU * n - t * sp * TAU);
+      return palGrad(P, Math.pow(v, 2.2));
+    }
+
+    case 'checker': {
+      const cell = Math.max(1, Math.round(p.cell || 2));
+      const c = (Math.floor(k.nx * 23 / cell) + Math.floor(k.ny * 6 / cell) + Math.floor(t * sp * 2)) % 2;
+      return hexRgb(P[Math.abs(c) % P.length]);
+    }
+
+    case 'flash': {
+      const ph = fract(t * sp);
+      return ph < (p.duty || 0.45) ? hexRgb(P[0]) : [6, 8, 12];
+    }
+
+    case 'sparkle': {
+      const h = hash1(k.i * 3.7 + Math.floor(t * sp * 6));
+      const v = h > 0.78 ? 1 : h * 0.16;
+      return mulRgb(hexRgb(P[0]), v);
+    }
+  }
+  return [0, 0, 0];
+}
+
+function blend(base, top, mode, op){
+  if(op <= 0) return base;
+  let c;
+  if(mode === 'add'){
+    c = [base[0] + top[0] * op, base[1] + top[1] * op, base[2] + top[2] * op];
+    return [clamp(c[0],0,255), clamp(c[1],0,255), clamp(c[2],0,255)];
+  }
+  if(mode === 'screen'){
+    const s = function(a,b){ return 255 - (255-a) * (255-b) / 255; };
+    c = [s(base[0], top[0]), s(base[1], top[1]), s(base[2], top[2])];
+    return mixRgb(base, c, op);
+  }
+  return mixRgb(base, top, op);
+}
+
+const BASE_RGB = [9, 11, 15];
+
+function paint(t){
+  const layers = state.layers.filter(function(l){ return l.on; });
+  const n = layers.length;
+  for(let i = 0; i < KEYS.length; i++){
+    const k = KEYS[i];
+    let rgb = BASE_RGB;
+    for(let j = n - 1; j >= 0; j--){
+      const L = layers[j];
+      if(L.type === 'manual'){
+        const c = L.colors && L.colors[k.id];
+        if(c) rgb = blend(rgb, hexRgb(c), L.blend, L.opacity == null ? 1 : L.opacity);
+        continue;
+      }
+      if(!FX_DEF[L.type]) continue;
+      if(L.mask && L.mask !== 'all' && L.mask.indexOf(k.id) === -1) continue;
+      rgb = blend(rgb, fxColor(L.type, L.params, t, k), L.blend, L.opacity == null ? 1 : L.opacity);
+    }
+    const r = rgb[0] | 0, g = rgb[1] | 0, b = rgb[2] | 0;
+    k._rgb = [r, g, b];
+    k.el.style.backgroundColor = 'rgb(' + r + ',' + g + ',' + b + ')';
+    const dark = luminance([r,g,b]) > 0.62;
+    if(dark !== !!k._dark){ k._dark = dark; k.el.classList.toggle('dark', dark); }
+  }
+}
+
+/* ================= 播放循环 ================= */
+let t0 = performance.now();
+let fpsAcc = 0, fpsCnt = 0, fpsLast = performance.now();
+
+function duration(){ return Math.max(1, state.duration || 8); }
+
+function loop(now){
+  requestAnimationFrame(loop);
+  const d = duration();
+  let t;
+  if(state.playing){
+    t = state.offset + (now - t0) / 1000;
+    if(t >= d){
+      if(state.loop){ t = t % d; state.offset = 0; t0 = now - t * 1000; }
+      else { t = d; state.offset = d; state.playing = false; syncTransport(); }
+    }
+  } else {
+    t = state.offset;
+  }
+  if(state.playing || dirty || Math.abs(t - lastPaintT) > 0.0005){
+    paint(t);
+    lastPaintT = t;
+    dirty = false;
+    hw.dirty = true;
+  }
+  movePlayhead(t, d);
+  updateCode(t);
+  hwTick(now);
+
+  fpsAcc += now - fpsLast; fpsCnt++; fpsLast = now;
+  if(fpsAcc > 600){
+    const fps = Math.round(1000 / (fpsAcc / fpsCnt));
+    $('#fpsTag').textContent = fps + ' FPS';
+    fpsAcc = 0; fpsCnt = 0;
+  }
+}
+
+function movePlayhead(t, d){
+  const p = clamp(t / d, 0, 1);
+  $('#playhead').style.left = (p * 100) + '%';
+}
+function updateCode(t){
+  const d = duration();
+  const tt = ((t % d) + d) % d;
+  const m = Math.floor(tt / 60);
+  const s = tt - m * 60;
+  const str = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s.toFixed(2);
+  const el = $('#tcode');
+  if(el.textContent !== str) el.textContent = str;
+}
+function syncTransport(){
+  $('#playIcon').innerHTML = state.playing
+    ? '<path d="M7 4h4v16H7zM13 4h4v16h-4z"/>'
+    : '<path d="M7 4l13 8-13 8z"/>';
+  $('#playBtn').title = state.playing ? '暂停 (空格)' : '播放 (空格)';
+}
+
+/* ================= 选区 ================= */
+const selSet = new Set();
+function syncSel(){
+  state.sel = Array.from(selSet);
+  for(let i = 0; i < KEYS.length; i++){
+    const k = KEYS[i];
+    const on = selSet.has(k.id);
+    if(on !== !!k._sel){ k._sel = on; k.el.classList.toggle('sel', on); }
+  }
+  renderParams();
+}
+function setSel(ids){ selSet.clear(); (ids || []).forEach(function(id){ selSet.add(id); }); syncSel(); }
+function toggleSel(id){ if(selSet.has(id)) selSet.delete(id); else selSet.add(id); syncSel(); }
+
+/* ================= 手绘层 ================= */
+function ensureManual(){
+  for(let i = 0; i < state.layers.length; i++){
+    const L = state.layers[i];
+    if(L.type === 'manual'){ L.on = true; return L; }
+  }
+  const L = newLayer('manual');
+  state.layers.unshift(L);
+  renderLayerList();
+  return L;
+}
+
+function paintKey(k, erase){
+  if(erase){
+    for(let i = 0; i < state.layers.length; i++){
+      const L = state.layers[i];
+      if(L.type === 'manual' && L.colors) delete L.colors[k.id];
+    }
+  } else {
+    const L = ensureManual();
+    if(!L.colors) L.colors = {};
+    if(L.colors[k.id] === state.brush) return;
+    L.colors[k.id] = state.brush;
+  }
+  dirty = true;
+  markDirty(true);
+}
+
+/* ================= 指针交互 ================= */
+let dragMode = null, dragStart = null, painting = false;
+
+board.addEventListener('pointerdown', function(e){
+  if(e.button !== 0) return;
+  const keyEl = e.target.closest('.key');
+  const k = keyEl ? keyById[keyEl.dataset.id] : null;
+
+  if(state.tool === 'select'){
+    // 先记下按下点，移动超过阈值才算拖框；否则松手当作点击
+    const p = boardPoint(e);
+    dragStart = {
+      x: p.x, y: p.y,
+      sx: e.clientX, sy: e.clientY,
+      additive: e.shiftKey,
+      base: e.shiftKey ? Array.from(selSet) : [],
+      onKey: k ? k.id : null,
+      rect: null
+    };
+    dragMode = 'pending';
+    try{ board.setPointerCapture(e.pointerId); }catch(err){}
+    return;
+  }
+  if(state.tool === 'paint'){
+    if(!k) return;
+    pushUndo();
+    const L = ensureManual();
+    if(!L.colors) L.colors = {};
+    L.colors[k.id] = state.brush;
+    painting = true;
+    k._painted = true;
+    dirty = true;
+    try{ board.setPointerCapture(e.pointerId); }catch(err){}
+    markDirty();
+    return;
+  }
+  if(state.tool === 'erase'){
+    pushUndo();
+    if(k) paintKey(k, true);
+    painting = true;
+    try{ board.setPointerCapture(e.pointerId); }catch(err){}
+    return;
+  }
+  if(state.tool === 'pick'){
+    if(k) pickColor(k);
+    return;
+  }
+});
+
+board.addEventListener('pointermove', function(e){
+  if(dragMode === 'pending'){
+    if(Math.abs(e.clientX - dragStart.sx) < 4 && Math.abs(e.clientY - dragStart.sy) < 4) return;
+    dragMode = 'marquee';
+  }
+  if(dragMode === 'marquee'){
+    const p = boardPoint(e);
+    const rect = {
+      x: Math.min(p.x, dragStart.x), y: Math.min(p.y, dragStart.y),
+      w: Math.abs(p.x - dragStart.x), h: Math.abs(p.y - dragStart.y)
+    };
+    dragStart.rect = rect;
+    marquee.hidden = false;
+    marquee.style.left = rect.x + 'px';
+    marquee.style.top = rect.y + 'px';
+    marquee.style.width = rect.w + 'px';
+    marquee.style.height = rect.h + 'px';
+    markCand(rect);
+    return;
+  }
+  if(painting){
+    const el = document.elementFromPoint(e.clientX, e.clientY);
+    const ke = el && el.closest ? el.closest('.key') : null;
+    if(ke){
+      const k = keyById[ke.dataset.id];
+      if(k && !k._painted){
+        k._painted = true;
+        if(state.tool === 'paint'){
+          const L = ensureManual();
+          if(!L.colors) L.colors = {};
+          L.colors[k.id] = state.brush;
+        } else {
+          paintKey(k, true);
+        }
+        dirty = true;
+      }
+    }
+  }
+});
+
+board.addEventListener('pointerup', function(e){
+  if(dragMode === 'marquee'){
+    const rect = dragStart && dragStart.rect;
+    // 拖得太短，当作点击处理
+    if(!rect || (rect.w < 4 && rect.h < 4)) commitSelClick();
+    else endMarquee();
+  } else if(dragMode === 'pending'){
+    commitSelClick();
+  }
+  dragMode = null;
+  dragStart = null;
+  painting = false;
+  marquee.hidden = true;
+  clearCand();
+  KEYS.forEach(function(k){ k._painted = false; });
+  try{ board.releasePointerCapture(e.pointerId); }catch(err){}
+});
+
+board.addEventListener('pointercancel', function(){
+  dragMode = null; dragStart = null; painting = false; marquee.hidden = true;
+  clearCand();
+  KEYS.forEach(function(k){ k._painted = false; });
+});
+
+/* 屏幕坐标 → 键盘本地坐标。
+   getBoundingClientRect 给的是缩放后的可视框，除以缩放比即还原到布局坐标。
+   （board 以中心为原点缩放，但可视框左上角始终对应布局原点，无需再偏移） */
+function boardPoint(e){
+  const r = board.getBoundingClientRect();
+  const z = state.zoom || 1;
+  return { x: (e.clientX - r.left) / z, y: (e.clientY - r.top) / z };
+}
+
+/* 松手时的点击语义：点已选中的键 → 反选；Shift 点击 → 追加/取消；点空白 → 清空 */
+function commitSelClick(){
+  const d = dragStart;
+  if(!d) return;
+  const id = d.onKey;
+  if(id){
+    if(d.additive){
+      toggleSel(id);
+    } else if(selSet.has(id)){
+      selSet.delete(id);
+      syncSel();
+    } else {
+      setSel([id]);
+    }
+  } else if(!d.additive){
+    setSel([]);
+  }
+}
+
+/* 落在框内的键（用键位真实几何判断，不做四舍五入） */
+function hitsInRect(rect){
+  const out = [];
+  KEYS.forEach(function(k){
+    const kx = PAD + k.x, ky = PAD + k.y;
+    if(kx + k.w > rect.x && kx < rect.x + rect.w && ky + k.h > rect.y && ky < rect.y + rect.h){
+      out.push(k.id);
+    }
+  });
+  return out;
+}
+
+/* 拖框过程中的候选高亮，只切 class，不触发重绘参数面板 */
+function markCand(rect){
+  const hit = Object.create(null);
+  hitsInRect(rect).forEach(function(id){ hit[id] = 1; });
+  for(let i = 0; i < KEYS.length; i++){
+    const k = KEYS[i];
+    const on = !!hit[k.id];
+    if(on !== !!k._cand){
+      k._cand = on;
+      k.el.classList.toggle('cand', on);
+    }
+  }
+}
+function clearCand(){
+  for(let i = 0; i < KEYS.length; i++){
+    const k = KEYS[i];
+    if(k._cand){ k._cand = false; k.el.classList.remove('cand'); }
+  }
+}
+
+function endMarquee(){
+  marquee.hidden = true;
+  const hits = hitsInRect(dragStart.rect);
+  if(dragStart.additive){
+    const merged = dragStart.base.slice();
+    hits.forEach(function(id){ if(merged.indexOf(id) === -1) merged.push(id); });
+    setSel(merged);
+  } else {
+    setSel(hits);
+  }
+}
+
+function pickColor(k){
+  const c = k.el.style.backgroundColor;
+  const m = c.match(/\d+/g);
+  if(!m) return;
+  const hex = rgbHex([+m[0],+m[1],+m[2]]);
+  setBrush(hex);
+  toast('已取色 ' + hex.toUpperCase());
+}
+
+/* ================= 图层 UI ================= */
+function renderLayerList(){
+  const wrap = $('#layerList');
+  if(!state.layers.length){
+    wrap.innerHTML = '<div class="empty">还没有图层<br>点左侧效果或「+ 新建」</div>';
+    return;
+  }
+  let html = '';
+  state.layers.forEach(function(L, idx){
+    const isManual = L.type === 'manual';
+    const name = isManual ? '手动上色' : (FX_DEF[L.type] ? FX_DEF[L.type].name : '未知');
+    let sub;
+    if(isManual){
+      const n = Object.keys(L.colors || {}).length;
+      sub = n + ' 个按键';
+    } else {
+      sub = (L.mask === 'all' ? '全键' : L.mask.length + ' 键') +
+            ' · ' + (L.blend === 'add' ? '叠加' : L.blend === 'screen' ? '滤色' : '正常');
+    }
+    html += '<div class="ly' + (L.id === state.activeId ? ' active' : '') + '" data-id="' + L.id + '">' +
+      '<div class="eye' + (L.on ? ' on' : '') + '" data-act="eye"></div>' +
+      '<div class="ly-name">' + name + '<small>' + sub + '</small></div>' +
+      '<div class="ly-ops">' +
+        '<button data-act="up" title="上移">↑</button>' +
+        '<button data-act="down" title="下移">↓</button>' +
+        '<button data-act="del" class="del" title="删除">×</button>' +
+      '</div></div>';
+  });
+  wrap.innerHTML = html;
+  if(!state.layers.some(function(l){ return l.id === state.activeId; })){
+    state.activeId = state.layers.length ? state.layers[0].id : null;
+  }
+}
+
+$('#layerList').addEventListener('click', function(e){
+  const row = e.target.closest('.ly');
+  if(!row) return;
+  const id = row.dataset.id;
+  const L = state.layers.find(function(l){ return l.id === id; });
+  if(!L) return;
+  const act = e.target.dataset.act;
+  if(act === 'eye'){
+    pushUndo(); L.on = !L.on; dirty = true;
+    renderLayerList(); markDirty();
+    return;
+  }
+  if(act === 'up' || act === 'down'){
+    const i = state.layers.indexOf(L);
+    const j = act === 'up' ? i - 1 : i + 1;
+    if(j < 0 || j >= state.layers.length) return;
+    pushUndo();
+    state.layers.splice(i, 1);
+    state.layers.splice(j, 0, L);
+    dirty = true;
+    renderLayerList(); renderTimeline(); markDirty();
+    return;
+  }
+  if(act === 'del'){
+    pushUndo();
+    state.layers = state.layers.filter(function(l){ return l.id !== id; });
+    if(state.activeId === id) state.activeId = state.layers.length ? state.layers[0].id : null;
+    dirty = true;
+    renderLayerList(); renderParams(); renderTimeline(); markDirty();
+    return;
+  }
+  state.activeId = id;
+  renderLayerList(); renderParams(); renderTimeline();
+});
+
+/* ================= 参数 UI ================= */
+function renderParams(){
+  const box = $('#params');
+  const L = state.layers.find(function(l){ return l.id === state.activeId; });
+  if(!L){ box.innerHTML = '<div class="empty">选择上方的图层<br>即可调整它的参数</div>'; return; }
+
+  const isManual = L.type === 'manual';
+  let html = '';
+
+  if(isManual){
+    const n = Object.keys(L.colors || {}).length;
+    html += '<div class="p-title">手动上色<span class="p-desc">画笔直接点上去的颜色</span></div>';
+    html += '<div class="p-note">本层当前有 ' + n + ' 个按键被上色。它总在最顶层，会盖住下方所有效果。</div>';
+    html += '<div class="p-actions"><button class="btn" data-act="clearManual">清除全部上色</button></div>';
+  } else {
+    const def = FX_DEF[L.type];
+    html += '<div class="p-title">' + def.name + '<span class="p-desc">' + def.desc + '</span></div>';
+    Object.keys(L.params).forEach(function(pk){
+      const meta = PARAM_META[pk];
+      if(!meta) return;
+      const v = L.params[pk];
+      if(meta.t === 'palette'){
+        const pv = (v && v.length) ? v : palOf(L.params);
+        L.params.palette = pv;
+        html += '<div class="p-row"><label>' + meta.label + '</label><div class="pset">' +
+          '<div class="pal">' +
+          pv.map(function(c, i){
+            return '<span class="pal-chip" style="background:' + c + '">' +
+              '<input type="color" data-pal="' + i + '" value="' + c + '">' +
+              (pv.length > 1 ? '<b data-paldel="' + i + '" title="移除这个颜色">×</b>' : '') +
+              '</span>';
+          }).join('') +
+          (pv.length < 6 ? '<button class="pal-add" data-paladd="1" title="再加一个颜色">+</button>' : '') +
+          '</div>' +
+          '<div class="pal-bar" style="background:linear-gradient(90deg,' + pv.join(',') + ')"></div>' +
+          '<div class="pal-pre">' + PAL_PRESETS.map(function(pp, i){
+            return '<i data-palpre="' + i + '" title="' + pp.name + '" style="background:linear-gradient(90deg,' + pp.c.join(',') + ')"></i>';
+          }).join('') + '</div></div></div>';
+      } else if(meta.t === 'range'){
+        html += '<div class="p-row"><label>' + meta.label + '</label><div class="rwrap">' +
+          '<input type="range" data-p="' + pk + '" min="' + meta.min + '" max="' + meta.max + '" step="' + meta.step + '" value="' + v + '">' +
+          '<span class="rv" data-rv="' + pk + '">' + Number(v).toFixed(2) + '</span></div></div>';
+      } else if(meta.t === 'select'){
+        html += '<div class="p-row"><label>' + meta.label + '</label><select data-p="' + pk + '">' +
+          meta.opts.map(function(o){ return '<option value="' + o[0] + '"' + (String(v) === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') +
+          '</select></div>';
+      }
+    });
+    html += '<div class="p-row"><label>混合</label><select data-p="__blend">' +
+      '<option value="normal"' + (L.blend === 'normal' ? ' selected' : '') + '>正常叠加</option>' +
+      '<option value="add"' + (L.blend === 'add' ? ' selected' : '') + '>相加（更亮）</option>' +
+      '<option value="screen"' + (L.blend === 'screen' ? ' selected' : '') + '>滤色</option></select></div>';
+    html += '<div class="p-row"><label>不透明度</label><div class="rwrap">' +
+      '<input type="range" data-p="__opacity" min="0" max="1" step="0.05" value="' + (L.opacity == null ? 1 : L.opacity) + '">' +
+      '<span class="rv" data-rv="__opacity">' + Number(L.opacity == null ? 1 : L.opacity).toFixed(2) + '</span></div></div>';
+    html += '<div class="p-actions">' +
+      '<button class="btn" data-act="maskSel">应用到选区' + (state.sel.length ? '（' + state.sel.length + '）' : '') + '</button>' +
+      '<button class="btn" data-act="maskAll">作用于全键盘</button></div>';
+  }
+  box.innerHTML = html;
+
+  box.querySelectorAll('[data-pal]').forEach(function(inp){
+    inp.addEventListener('input', function(){
+      const i = +inp.dataset.pal;
+      L.params.palette[i] = inp.value;
+      if(inp.parentNode) inp.parentNode.style.background = inp.value;
+      const bar = box.querySelector('.pal-bar');
+      if(bar) bar.style.background = 'linear-gradient(90deg,' + L.params.palette.join(',') + ')';
+      dirty = true; markDirty();
+    });
+  });
+  box.querySelectorAll('[data-paldel]').forEach(function(b){
+    b.addEventListener('click', function(e){
+      e.preventDefault(); e.stopPropagation();
+      if(L.params.palette.length <= 1){ toast('至少保留一个颜色'); return; }
+      pushUndo();
+      L.params.palette.splice(+b.dataset.paldel, 1);
+      dirty = true; renderParams(); markDirty();
+    });
+  });
+  box.querySelectorAll('[data-paladd]').forEach(function(b){
+    b.addEventListener('click', function(){
+      if(L.params.palette.length >= 6){ toast('最多 6 个颜色'); return; }
+      pushUndo();
+      L.params.palette.push('#ffffff');
+      dirty = true; renderParams(); markDirty();
+    });
+  });
+  box.querySelectorAll('[data-palpre]').forEach(function(b){
+    b.addEventListener('click', function(){
+      const pp = PAL_PRESETS[+b.dataset.palpre];
+      pushUndo();
+      L.params.palette = pp.c.slice();
+      dirty = true; renderParams(); markDirty();
+      toast('已套用「' + pp.name + '」配色');
+    });
+  });
+
+  box.querySelectorAll('[data-p]').forEach(function(inp){
+    const pk = inp.dataset.p;
+    const ev = inp.tagName === 'SELECT' ? 'change' : 'input';
+    inp.addEventListener(ev, function(){
+      const val = inp.value;
+      if(pk === '__blend'){ L.blend = val; }
+      else if(pk === '__opacity'){ L.opacity = parseFloat(val); }
+      else {
+        L.params[pk] = (PARAM_META[pk] && PARAM_META[pk].t === 'range') ? parseFloat(val) : val;
+      }
+      if(pk === '__blend'){ renderLayersSoft(); renderTimeline(); }
+      else if(pk === '__opacity'){ const rv = box.querySelector('[data-rv="__opacity"]'); if(rv) rv.textContent = Number(val).toFixed(2); }
+      else if(PARAM_META[pk] && PARAM_META[pk].t === 'range'){
+        const rv = box.querySelector('[data-rv="' + pk + '"]');
+        if(rv) rv.textContent = Number(val).toFixed(2);
+      } else {
+        const sp = inp.parentNode.querySelector('span');
+        if(sp) sp.textContent = String(val).toUpperCase();
+        if(ev === 'input'){
+          const sw = box.querySelector('[data-p="' + pk + '"]');
+          if(sw) sw.value = val;
+        }
+      }
+      dirty = true;
+      markDirty();
+    });
+  });
+
+  box.querySelectorAll('[data-act]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      const act = btn.dataset.act;
+      if(act === 'clearManual'){
+        pushUndo(); L.colors = {}; dirty = true; renderParams(); renderLayerList(); markDirty();
+      } else if(act === 'maskAll'){
+        pushUndo(); L.mask = 'all'; dirty = true; renderParams(); renderLayerList(); markDirty();
+        toast('已作用于全键盘');
+      } else if(act === 'maskSel'){
+        if(!state.sel.length){ toast('请先在键盘上框选按键'); return; }
+        pushUndo(); L.mask = state.sel.slice(); dirty = true; renderParams(); renderLayerList(); markDirty();
+        toast('已限定到 ' + state.sel.length + ' 个按键');
+      }
+    });
+  });
+}
+
+function renderLayersSoft(){ renderLayerList(); renderParams(); }
+
+/* ================= 时间轴 UI ================= */
+function renderRuler(){
+  const d = duration();
+  const ruler = $('#ruler');
+  ruler.querySelectorAll('.tk').forEach(function(n){ n.remove(); });
+  const step = d <= 8 ? 1 : d <= 16 ? 2 : d <= 30 ? 5 : 10;
+  for(let s = 0; s <= d; s += step){
+    const tk = document.createElement('div');
+    tk.className = 'tk';
+    tk.style.left = (s / d * 100) + '%';
+    if(s < d) tk.innerHTML = '<span>' + s + 's</span>';
+    ruler.insertBefore(tk, $('#playhead'));
+  }
+}
+
+function renderTimeline(){
+  const wrap = $('#tlRows');
+  if(!state.layers.length){
+    wrap.innerHTML = '<div class="trow" style="height:34px"><div class="lane-label"></div><div class="lane" style="display:flex;align-items:center;padding-left:14px;color:#3d4757;font-size:11px">暂无图层</div></div>';
+    return;
+  }
+  let html = '';
+  state.layers.forEach(function(L){
+    const name = L.type === 'manual' ? '手动上色' : (FX_DEF[L.type] ? FX_DEF[L.type].name : '未知');
+    html += '<div class="trow' + (L.id === state.activeId ? ' active' : '') + '" data-id="' + L.id + '"' +
+      (L.on ? '' : ' style="opacity:.42"') + '>' +
+      '<div class="lane-label">' + name + '</div>' +
+      '<div class="lane"><div class="bar"><div class="mk"></div><b>' + name + '</b></div></div></div>';
+  });
+  wrap.innerHTML = html;
+}
+
+$('#tlRows').addEventListener('click', function(e){
+  const row = e.target.closest('.trow');
+  if(!row || !row.dataset.id) return;
+  state.activeId = row.dataset.id;
+  renderLayerList(); renderParams(); renderTimeline();
+});
+
+/* 标尺拖动 */
+(function bindRuler(){
+  const ruler = $('#ruler');
+  let scrubbing = false;
+  function setFromEvent(e){
+    const r = ruler.getBoundingClientRect();
+    const p = clamp((e.clientX - r.left) / r.width, 0, 1);
+    state.offset = p * duration();
+    t0 = performance.now() - state.offset * 1000;
+    dirty = true;
+  }
+  ruler.addEventListener('pointerdown', function(e){
+    scrubbing = true;
+    state.playing = false;
+    syncTransport();
+    setFromEvent(e);
+    ruler.setPointerCapture(e.pointerId);
+  });
+  ruler.addEventListener('pointermove', function(e){ if(scrubbing) setFromEvent(e); });
+  ruler.addEventListener('pointerup', function(e){
+    scrubbing = false;
+    try{ ruler.releasePointerCapture(e.pointerId); }catch(err){}
+  });
+})();
+
+/* ================= 效果库 ================= */
+function renderFxList(){
+  const wrap = $('#fxList');
+  let html = '';
+  Object.keys(FX_DEF).forEach(function(k){
+    const d = FX_DEF[k];
+    html += '<div class="fx" data-fx="' + k + '">' +
+      '<div class="fx-ic"><svg viewBox="0 0 24 24">' + ICONS[k] + '</svg></div>' +
+      '<div class="fx-tx"><b>' + d.name + '</b><span>' + d.desc + '</span></div>' +
+      '<div class="plus">+</div></div>';
+  });
+  wrap.innerHTML = html;
+}
+
+$('#fxList').addEventListener('click', function(e){
+  const item = e.target.closest('.fx');
+  if(!item) return;
+  const type = item.dataset.fx;
+  const L = newLayer(type, state.sel.length ? state.sel.slice() : 'all');
+  pushUndo();
+  state.layers.unshift(L);
+  state.activeId = L.id;
+  dirty = true;
+  renderLayerList(); renderParams(); renderTimeline(); markDirty();
+  toast('已添加「' + FX_DEF[type].name + '」' + (state.sel.length ? '到 ' + state.sel.length + ' 个按键' : ''));
+});
+
+$('#addLayer').addEventListener('click', function(){
+  openFxPicker();
+});
+
+function openFxPicker(){
+  const L = newLayer('breathing', state.sel.length ? state.sel.slice() : 'all');
+  pushUndo();
+  state.layers.unshift(L);
+  state.activeId = L.id;
+  dirty = true;
+  renderLayerList(); renderParams(); renderTimeline(); markDirty();
+  toast('新图层已创建，可在右侧调整参数');
+}
+
+/* ================= 预设 ================= */
+function renderPresets(){
+  const wrap = $('#presets');
+  wrap.innerHTML = PRESETS.map(function(p, i){
+    return '<button class="preset" data-i="' + i + '"><i class="sw" style="background:' + p.sw + '"></i>' + p.name + '</button>';
+  }).join('');
+}
+$('#presets').addEventListener('click', function(e){
+  const b = e.target.closest('.preset');
+  if(!b) return;
+  applyPreset(PRESETS[+b.dataset.i]);
+});
+function applyPreset(p){
+  pushUndo();
+  state.layers = p.build();
+  state.activeId = state.layers[0] ? state.layers[0].id : null;
+  state.offset = 0; t0 = performance.now();
+  dirty = true;
+  renderLayerList(); renderParams(); renderTimeline(); markDirty();
+  toast('已应用场景「' + p.name + '」');
+}
+
+/* ================= 工具 ================= */
+function setTool(t){
+  state.tool = t;
+  document.querySelectorAll('.tbtn').forEach(function(b){
+    b.classList.toggle('on', b.dataset.tool === t);
+  });
+  board.style.cursor = t === 'paint' ? 'crosshair' : t === 'erase' ? 'cell' : t === 'pick' ? 'copy' : 'default';
+}
+document.querySelectorAll('.tbtn').forEach(function(b){
+  b.addEventListener('click', function(){ setTool(b.dataset.tool); });
+});
+
+/* ================= 画笔颜色 ================= */
+function setBrush(hex){
+  state.brush = hex;
+  $('#brush').value = hex;
+  if(state.recent.indexOf(hex) === -1){
+    state.recent.unshift(hex);
+    state.recent = state.recent.slice(0, 8);
+    renderSwatches();
+  }
+}
+function renderSwatches(){
+  $('#swatches').innerHTML = state.recent.map(function(c){
+    return '<i data-c="' + c + '" style="background:' + c + '"></i>';
+  }).join('');
+}
+$('#swatches').addEventListener('click', function(e){
+  const i = e.target.closest('i');
+  if(i) setBrush(i.dataset.c);
+});
+$('#brush').addEventListener('input', function(e){
+  state.brush = e.target.value;
+});
+
+/* ================= 快速选区 ================= */
+$('#quickSel').addEventListener('change', function(e){
+  const v = e.target.value;
+  e.target.value = '';
+  if(!v) return;
+  if(v === 'none'){ setSel([]); return; }
+  if(v === 'all'){ setSel(KEYS.map(function(k){ return k.id; })); return; }
+  if(v === 'main' || v === 'pad'){
+    setSel(KEYS.filter(function(k){ return k.g === v; }).map(function(k){ return k.id; }));
+    return;
+  }
+  if(v === 'wasd'){
+    setSel(KEYS.filter(function(k){ return ['W','A','S','D'].indexOf(k.label) !== -1 && k.g === 'main'; }).map(function(k){ return k.id; }));
+    return;
+  }
+  if(v === 'arrows'){
+    setSel(KEYS.filter(function(k){ return ['↑','↓','←','→'].indexOf(k.label) !== -1; }).map(function(k){ return k.id; }));
+  }
+});
+
+/* ================= 缩放 ================= */
+function applyZoom(z){
+  state.zoom = clamp(z, 0.35, 1.6);
+  board.style.transform = 'scale(' + state.zoom + ')';
+  $('#zoomVal').textContent = Math.round(state.zoom * 100) + '%';
+}
+function fitView(){
+  const r = stageView.getBoundingClientRect();
+  const pad = 56;
+  const z = Math.min((r.width - pad) / BOARD_W, (r.height - pad) / BOARD_H, 1.15);
+  applyZoom(z);
+}
+$('#zoomIn').addEventListener('click', function(){ state.autoFit = false; applyZoom(state.zoom + 0.1); });
+$('#zoomOut').addEventListener('click', function(){ state.autoFit = false; applyZoom(state.zoom - 0.1); });
+$('#fitBtn').addEventListener('click', function(){ state.autoFit = true; fitView(); });
+
+/* ================= 播放控制 ================= */
+$('#playBtn').addEventListener('click', function(){
+  state.playing = !state.playing;
+  if(state.playing){
+    t0 = performance.now() - state.offset * 1000;
+  }
+  syncTransport();
+});
+$('#toStart').addEventListener('click', function(){
+  state.offset = 0; t0 = performance.now(); dirty = true;
+});
+$('#toEnd').addEventListener('click', function(){
+  state.offset = duration(); state.playing = false; t0 = performance.now(); dirty = true;
+  syncTransport();
+});
+$('#durInput').addEventListener('input', function(e){
+  const v = parseFloat(e.target.value);
+  if(!isNaN(v)){ state.duration = clamp(v, 1, 60); renderRuler(); dirty = true; }
+});
+$('#loopChk').addEventListener('change', function(e){ state.loop = e.target.checked; });
+
+/* ================= 撤销 / 重做 ================= */
+function snapshot(){
+  return JSON.stringify({
+    layers: state.layers,
+    duration: state.duration,
+    loop: state.loop,
+    activeId: state.activeId
+  });
+}
+function restore(json){
+  const o = JSON.parse(json);
+  state.layers = o.layers || [];
+  state.duration = o.duration || 8;
+  state.loop = !!o.loop;
+  state.activeId = o.activeId || (state.layers[0] && state.layers[0].id) || null;
+  $('#durInput').value = state.duration;
+  $('#loopChk').checked = state.loop;
+  dirty = true;
+  renderLayerList(); renderParams(); renderTimeline(); renderRuler(); markDirty();
+}
+function pushUndo(){
+  undoStack.push(snapshot());
+  if(undoStack.length > 60) undoStack.shift();
+  redoStack.length = 0;
+  syncUndoButtons();
+}
+function undo(){
+  if(!undoStack.length) return;
+  redoStack.push(snapshot());
+  restore(undoStack.pop());
+  syncUndoButtons();
+  toast('已撤销');
+}
+function redo(){
+  if(!redoStack.length) return;
+  undoStack.push(snapshot());
+  restore(redoStack.pop());
+  syncUndoButtons();
+  toast('已重做');
+}
+function syncUndoButtons(){
+  $('#undo').disabled = undoStack.length === 0;
+  $('#redo').disabled = redoStack.length === 0;
+}
+$('#undo').addEventListener('click', undo);
+$('#redo').addEventListener('click', redo);
+
+/* ================= 存储 ================= */
+let saveTimer = null;
+function markDirty(){
+  const tip = $('#saveTip');
+  if(tip) tip.textContent = '编辑中…';
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(persist, 500);
+}
+function persist(){
+  try{
+    localStorage.setItem(STORE_KEY, snapshot());
+    const tip = $('#saveTip');
+    if(tip) tip.textContent = '已自动保存';
+  }catch(err){ /* 忽略配额错误 */ }
+}
+function loadStored(){
+  try{
+    const raw = localStorage.getItem(STORE_KEY);
+    if(!raw) return false;
+    const o = JSON.parse(raw);
+    if(!o || !Array.isArray(o.layers) || !o.layers.length) return false;
+    state.layers = o.layers;
+    state.duration = o.duration || 8;
+    state.loop = o.loop !== false;
+    state.activeId = o.activeId || o.layers[0].id;
+    normalizeLayers(state.layers);
+    return true;
+  }catch(err){ return false; }
+}
+
+function normalizeLayers(list){
+  list.forEach(function(L){
+    if(L.opacity == null) L.opacity = 1;
+    if(!L.blend) L.blend = 'normal';
+    if(!L.mask) L.mask = 'all';
+    if(!L.params) L.params = {};
+    if(L.type === 'manual' && !L.colors) L.colors = {};
+    if(!L.id) L.id = nextId();
+    L.on = L.on !== false;
+
+    const def = FX_DEF[L.type];
+    if(def){
+      // 旧工程的 color1/color2 并成调色板；缺参数的新图层按默认补齐
+      Object.keys(def.params).forEach(function(pk){
+        if(pk === 'palette') return;
+        if(L.params[pk] == null) L.params[pk] = def.params[pk];
+      });
+      if(!Array.isArray(L.params.palette) || !L.params.palette.length){
+        const arr = [];
+        if(typeof L.params.color1 === 'string') arr.push(L.params.color1);
+        if(typeof L.params.color2 === 'string') arr.push(L.params.color2);
+        L.params.palette = arr.length ? arr : (def.params.palette || ['#35e0ff']).slice();
+      }
+      delete L.params.color1;
+      delete L.params.color2;
+      // 旧的 dir: 1 / -1 换成新方向 id
+      if(!L.params.dir && def.params.dir) L.params.dir = def.params.dir;
+      if(L.params.dir != null && DIR_IDS.indexOf(String(L.params.dir)) === -1){
+        L.params.dir = (String(L.params.dir) === '-1' || L.params.dir === -1) ? 'rl'
+                     : (String(L.params.dir) === '1' || L.params.dir === 1) ? 'lr'
+                     : (def.params.dir || 'lr');
+      }
+    }
+  });
+}
+
+/* ================= 导入 / 导出 ================= */
+$('#exportBtn').addEventListener('click', function(){
+  const data = {
+    app: 'Aura Studio',
+    version: 2,
+    savedAt: new Date().toISOString(),
+    duration: state.duration,
+    loop: state.loop,
+    layers: state.layers
+  };
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  const d = new Date();
+  const stamp = d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0');
+  a.href = url;
+  a.download = 'aura-config-' + stamp + '.json';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(function(){ URL.revokeObjectURL(url); }, 2000);
+  toast('配置已导出');
+});
+
+let fileInput = null;
+$('#importBtn').addEventListener('click', function(){
+  if(!fileInput){
+    fileInput = document.createElement('input');
+    fileInput.type = 'file';
+    fileInput.accept = '.json,application/json';
+    fileInput.style.display = 'none';
+    document.body.appendChild(fileInput);
+    fileInput.addEventListener('change', function(){
+      const f = fileInput.files && fileInput.files[0];
+      if(!f) return;
+      const fr = new FileReader();
+      fr.onload = function(){
+        try{
+          const o = JSON.parse(String(fr.result));
+          const layers = o.layers || (Array.isArray(o) ? o : null);
+          if(!layers || !layers.length) throw new Error('bad');
+          pushUndo();
+          state.layers = layers;
+          normalizeLayers(state.layers);
+          state.duration = o.duration || 8;
+          state.loop = o.loop !== false;
+          state.activeId = state.layers[0].id;
+          $('#durInput').value = state.duration;
+          $('#loopChk').checked = state.loop;
+          dirty = true;
+          renderLayerList(); renderParams(); renderTimeline(); renderRuler(); markDirty();
+          toast('已载入配置，共 ' + layers.length + ' 个图层');
+        }catch(err){
+          toast('文件格式不对，导入失败');
+        }
+        fileInput.value = '';
+      };
+      fr.readAsText(f);
+    });
+  }
+  fileInput.click();
+});
+
+/* ================= 提示 / 弹窗 ================= */
+let toastTimer = null;
+function toast(msg){
+  const el = $('#toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 1800);
+}
+$('#helpBtn').addEventListener('click', function(){ $('#modal').classList.add('show'); });
+$('#closeModal').addEventListener('click', function(){ $('#modal').classList.remove('show'); });
+$('#modal').addEventListener('click', function(e){ if(e.target === $('#modal')) $('#modal').classList.remove('show'); });
+
+/* 效果全集 */
+const FX_INVENTORY = [
+  { g:'Aura Creator 界面上直接能看到的（你的截图里就是这 6 项）', items:[
+    ['恒亮','稳定单色','yes'],
+    ['呼吸','明暗缓入缓出','yes'],
+    ['彩色循环','色相整体旋转','yes'],
+    ['彩虹','七彩顺次流动','yes'],
+    ['闪烁','规律爆闪','yes'],
+    ['彗星','拖尾光点横向划过','yes']
+  ]},
+  { g:'同一个列表里藏在下面的（要往下滚 / 按设备类型才出现）', items:[
+    ['波浪','明暗波峰扫过键盘','yes'],
+    ['涟漪','自中心扩散的同心波','yes'],
+    ['渐变','双色从左到右过渡','yes'],
+    ['繁星','随机点亮的小星点（本台叫「星火」）','yes'],
+    ['流彩','多段色带沿键盘流动','no']
+  ]},
+  { g:'Aura Creator 里确实存在，但要额外模块 / 传感器', items:[
+    ['音乐律动','音频频谱、音频条、音频波浪、音频雨滴、音频频闪、音频撞色、音频彩色循环','no'],
+    ['智能灯效','按 CPU / GPU 温度与占用率上色','no'],
+    ['屏幕取色','实时抓取屏幕平均色，同步辨色','no'],
+    ['信号同步','与其它 Aura Sync 设备对齐相位','no'],
+    ['自适应色彩','跟随壁纸 / 画面主色变化','no']
+  ]},
+  { g:'本工作台额外做的（Aura Creator 没有）', items:[
+    ['手绘层','画笔直接点色，独立于效果层，永远盖在最上面','yes'],
+    ['图层混合','相加 / 滤色，叠出更亮的复合效果','yes'],
+    ['按选区生效','任何效果只作用于框选的几个键','yes']
+  ]}
+];
+function renderFxAll(){
+  $('#fxAllList').innerHTML = FX_INVENTORY.map(function(g){
+    return '<div class="fxg">' + g.g + '</div>' + g.items.map(function(it){
+      return '<div class="fxi"><b>' + it[0] + '</b><span>' + it[1] + '</span><em class="' +
+        (it[2] === 'yes' ? 'yes' : 'no') + '">' + (it[2] === 'yes' ? '可用' : '未接入') + '</em></div>';
+    }).join('');
+  }).join('') + '<div class="p-note" style="margin-top:12px">依据：本机 Aura Creator 4.7.4.0 的资源与 AuraSdk_x64.dll / AuraEditor.dll 中的字符串与接口，不是凭印象列的。</div>';
+}
+$('#fxAll').addEventListener('click', function(){ renderFxAll(); $('#fxModal').classList.add('show'); });
+$('#closeFxModal').addEventListener('click', function(){ $('#fxModal').classList.remove('show'); });
+$('#fxModal').addEventListener('click', function(e){ if(e.target === $('#fxModal')) $('#fxModal').classList.remove('show'); });
+$('#otherDev').addEventListener('click', function(){
+  toast('主板 / 内存 / 风扇灯效正在接入，可先把键盘调顺手');
+});
+
+/* ================= 键盘快捷键 ================= */
+document.addEventListener('keydown', function(e){
+  const tag = (e.target.tagName || '').toLowerCase();
+  if(tag === 'input' || tag === 'select' || tag === 'textarea') return;
+
+  if((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z'){
+    e.preventDefault();
+    if(e.shiftKey) redo(); else undo();
+    return;
+  }
+  if((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'y'){ e.preventDefault(); redo(); return; }
+  if((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's'){
+    e.preventDefault(); persist(); toast('已保存到本地'); return;
+  }
+
+  switch(e.key){
+    case '1': setTool('select'); break;
+    case '2': setTool('paint'); break;
+    case '3': setTool('erase'); break;
+    case '4': setTool('pick'); break;
+    case ' ': e.preventDefault(); $('#playBtn').click(); break;
+    case 'Escape':
+      setSel([]);
+      $('#modal').classList.remove('show');
+      break;
+    case 'a': case 'A':
+      setSel(KEYS.map(function(k){ return k.id; }));
+      break;
+    case 'Delete': case 'Backspace':
+      if(state.sel.length){
+        e.preventDefault();
+        pushUndo();
+        state.sel.forEach(function(id){ paintKey(keyById[id], true); });
+        renderParams(); renderLayerList();
+        toast('已清除 ' + state.sel.length + ' 个按键的手绘颜色');
+      }
+      break;
+    case '[': {
+      state.playing = false; syncTransport();
+      state.offset = Math.max(0, state.offset - 0.1);
+      t0 = performance.now() - state.offset * 1000;
+      dirty = true;
+      break;
+    }
+    case ']': {
+      state.playing = false; syncTransport();
+      state.offset = Math.min(duration(), state.offset + 0.1);
+      t0 = performance.now() - state.offset * 1000;
+      dirty = true;
+      break;
+    }
+  }
+});
+
+window.addEventListener('resize', function(){
+  if(state.autoFit) fitView();
+});
+
+/* ================= 硬件接管（LightingService REST） ================= */
+const AURA_BASE = 'http://127.0.0.1:27339/AuraSDK';
+
+/* 设备表里的键名 → Aura REST 的键名 */
+const AURA_KEYMAP = {
+  'ESC':'ESCAPE', 'PRINT':'SYSRQ', 'SCROLL':'SCROLL', 'PAUSE':'PAUSE',
+  'TLIDE':'GRAVE', 'NEG':'MINUS', 'EQUATION':'EQUALS', 'BACKSPACE':'BACK',
+  'PGUP':'PRIOR', 'PGDN':'NEXT', 'DEL':'DELETE',
+  'NUM_LOCK':'NUMLOCK', 'NUM_DIV':'DIVIDE', 'NUM_STAR':'MULTIPLY',
+  'NUM_NEG':'SUBTRACT', 'NUM_PLUS':'ADD', 'NUM_ENTER':'NUMPADENTER', 'NUM_DOT':'DECIMAL',
+  'L_BRACKETS':'LBRACKET', 'R_BRACKETS':'RBRACKET',
+  'CAP':'CAPITAL', 'ENTER':'RETURN',
+  'L_SHIFT':'LSHIFT', 'R_SHIFT':'RSHIFT', 'DOT':'PERIOD',
+  'UP_ARROW':'UP', 'L_ARROW':'LEFT', 'DN_ARROW':'DOWN', 'R_ARROW':'RIGHT',
+  'L_CTRL':'LCONTROL', 'L_WIN':'LWIN', 'L_ALT':'LMENU',
+  'R_ALT':'RMENU', 'R_CTRL':'RCONTROL', 'APP':'APPS',
+  'ROG Logo':'LOGO'
+};
+
+function auraKeyName(n){
+  if(AURA_KEYMAP[n]) return AURA_KEYMAP[n];
+  if(/^F\d+$/.test(n)) return n;
+  if(/^NUM_\d$/.test(n)) return 'NUMPAD' + n.charAt(4);
+  return n;                     // A-Z、0-9、COMMA、SLASH、SPACE… 同名
+}
+
+const hw = {
+  on: false, busy: false, layout: null, last: 0, fails: 0, dirty: false,
+  minGap: 40,                    // ~25fps，给键盘固件留余量
+  stats: { sent: 0, fps: 0, accT: 0, accN: 0 }
+};
+
+function hwSetUI(mode, text){
+  const b = $('#hwBtn'), t = $('#hwText');
+  if(!b || !t) return;
+  b.classList.remove('on', 'err', 'busy');
+  if(mode === 'on'){ b.classList.add('on'); t.textContent = text || '已接管'; }
+  else if(mode === 'err'){ b.classList.add('err'); t.textContent = text || '连接失败'; }
+  else if(mode === 'busy'){ b.classList.add('busy'); t.textContent = text || '连接中…'; }
+  else { t.textContent = text || '接管键盘'; }
+}
+
+function hwFail(msg){
+  hw.on = false;
+  hwSetUI('err', '连接失败');
+  $('#hwBtn').title = msg + '\n点击重试';
+  toast(msg);
+}
+
+async function hwApi(path, opt){
+  const r = await fetch(AURA_BASE + path, opt);
+  if(!r.ok) throw new Error('HTTP ' + r.status);
+  return r.json();
+}
+
+async function hwConnect(){
+  if(location.protocol === 'file:'){
+    hwFail('浏览器不允许 file:// 页面直连本地设备。请双击「启动工作台.bat」用本地地址打开。');
+    return;
+  }
+  hwSetUI('busy');
+  try{
+    // 1) 夺取 LED 控制权（13 = 之前已定义，同样可用）
+    let j = await hwApi('', {
+      method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({category: 'SDK'})
+    });
+    if(j.result !== '0' && j.result !== '13') throw new Error('初始化返回 ' + j.result + '（' + auraErr(j.result) + '）');
+
+    // 2) 确认键盘存在
+    j = await hwApi('/AuraDevice');
+    if(j.result !== '0') throw new Error('设备枚举返回 ' + j.result);
+    if(!j.Keyboard) throw new Error('没有检测到键盘设备');
+
+    // 3) 拉取键位坐标
+    j = await hwApi('/Keyboard/layout');
+    if(j.result !== '0') throw new Error('布局读取返回 ' + j.result);
+    const lay = {};
+    Object.keys(j).forEach(function(k){
+      if(k === 'result') return;
+      lay[k] = [parseInt(j[k].x, 10), parseInt(j[k].y, 10)];
+    });
+
+    let mapped = 0;
+    KEYS.forEach(function(k){
+      if(k.ind) return;
+      const nm = 'ROG_KEY_' + auraKeyName(k.key);
+      if(lay[nm]){ k._aura = nm; mapped++; }
+    });
+    if(!mapped) throw new Error('键位无法匹配（键盘型号未在 SDK 布局表中）');
+
+    hw.layout = lay;
+    hw.on = true;
+    hw.fails = 0;
+    hw.last = 0;
+    hw.dirty = true;
+    hw.stats = { sent: 0, fps: 0, accT: performance.now(), accN: 0 };
+    hwSetUI('on', '已接管 · ' + mapped + ' 键');
+    $('#hwBtn').title = '正在把预览画面实时写入键盘。点击断开并恢复系统默认灯效。';
+    toast('已接管键盘：' + mapped + ' 个按键可实时控制');
+  }catch(e){
+    hwFail('接管失败：' + e.message);
+  }
+}
+
+async function hwRelease(){
+  hw.on = false;
+  hw.busy = false;
+  hwSetUI('', '接管键盘');
+  try{
+    await fetch(AURA_BASE, {method: 'DELETE', timeout: 20000});
+    toast('已断开，灯效交还系统');
+  }catch(e){
+    // DELETE 由服务端恢复默认灯效，耗时会稍长；超时不代表失败
+    toast('已断开，灯效交还系统');
+  }
+}
+
+function auraErr(code){
+  const m = {'1':'服务未就绪','2':'实例化失败','3':'参数错误','4':'内部异常',
+             '5':'未接管','6':'没有设备','13':'类别已占用','15':'不是 SDK 类别'};
+  return m[String(code)] || ('错误码 ' + code);
+}
+
+/* 收集当前一帧：界面每个键的颜色 → 硬件坐标 */
+function hwFramePayload(){
+  const seen = Object.create(null);
+  const data = [];
+  let sr = 0, sg = 0, sb = 0, n = 0;
+  let deco = null;                 // ROG Logo 的颜色，留给装饰灯组
+  for(let i = 0; i < KEYS.length; i++){
+    const k = KEYS[i];
+    if(k.ind || !k._aura) continue;
+    const pos = hw.layout[k._aura];
+    if(!pos) continue;
+    // (-1,-1) 是 Logo + 左右侧条共用的灯组，统一处理
+    if(pos[0] === -1 && pos[1] === -1){ deco = k._rgb || BASE_RGB; continue; }
+    const key = pos[0] + ',' + pos[1];
+    if(seen[key]) continue;          // 同一灯位只发一次
+    seen[key] = 1;
+    const c = k._rgb || BASE_RGB;
+    const r = Math.max(0, Math.min(255, c[0] | 0));
+    const g = Math.max(0, Math.min(255, c[1] | 0));
+    const b = Math.max(0, Math.min(255, c[2] | 0));
+    sr += r; sg += g; sb += b; n++;
+    data.push({
+      device: 'Keyboard', range: 'custom',
+      x: String(pos[0]), y: String(pos[1]),
+      color: String((b << 16) | (g << 8) | r),   // BGR
+      apply: 'false'
+    });
+  }
+  // 装饰灯组：优先跟随 Logo 颜色，没设过就取主键区平均色
+  const dpos = hw.layout['ROG_KEY_LOGO'] || hw.layout['ROG_KEY_LSIDE'] || hw.layout['ROG_KEY_RSIDE'];
+  if(dpos && !seen['-1,-1']){
+    seen['-1,-1'] = 1;
+    const c = deco || (n ? [(sr / n) | 0, (sg / n) | 0, (sb / n) | 0] : BASE_RGB);
+    const r = c[0] | 0, g = c[1] | 0, b = c[2] | 0;
+    data.push({device: 'Keyboard', range: 'custom',
+      x: String(dpos[0]), y: String(dpos[1]),
+      color: String(((b << 16) | (g << 8) | r) & 0xFFFFFF), apply: 'false'});
+  }
+  data.push({device: 'Keyboard', apply: 'true'});
+  return data;
+}
+
+function hwTick(now){
+  if(!hw.on || hw.busy || !hw.dirty) return;
+  if(now - hw.last < hw.minGap) return;
+  hw.last = now;
+  hw.dirty = false;
+  hw.busy = true;
+  const payload = hwFramePayload();
+  fetch(AURA_BASE + '/AuraDevice', {
+    method: 'PUT', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({data: payload})
+  }).then(function(r){ return r.json(); }).then(function(j){
+    hw.busy = false;
+    if(j.result !== '0'){
+      hw.fails++;
+      if(hw.fails > 5) hwFail('写入被拒绝（错误码 ' + j.result + '），已停止接管');
+    } else {
+      hw.fails = 0;
+      hw.stats.sent++;
+      hw.stats.accN++;
+      if(now - hw.stats.accT > 800){
+        hw.stats.fps = Math.round(hw.stats.accN * 1000 / (now - hw.stats.accT));
+        hw.stats.accT = now; hw.stats.accN = 0;
+        const t = $('#hwText');
+        if(t && hw.on) t.textContent = '已接管 · ' + hw.stats.fps + ' FPS';
+      }
+    }
+  }).catch(function(){
+    hw.busy = false;
+    hw.dirty = true;
+    hw.fails++;
+    if(hw.fails > 5) hwFail('与 LightingService 的连接中断');
+  });
+}
+
+$('#hwBtn').addEventListener('click', function(){
+  if(hw.on) hwRelease();
+  else hwConnect();
+});
+
+window.addEventListener('beforeunload', function(){
+  if(!hw.on) return;
+  hw.on = false;
+  // 同步 XHR：页面关闭前必须确保释放请求真的发出去，
+  // 否则键盘会卡在最后一次推送的灯效上
+  try{
+    const x = new XMLHttpRequest();
+    x.open('DELETE', AURA_BASE, false);
+    x.send(null);
+  }catch(e){}
+});
+
+/* 调试出口（控制台可用） */
+window.__aura = {
+  hw: hw, tick: hwTick, payload: hwFramePayload, state: state, keys: KEYS,
+  FX: FX_DEF, DIRS: DIRS, dirU: dirU, palOf: palOf, fxColor: fxColor,
+  paint: paint, newLayer: newLayer, normalize: normalizeLayers, renderParams: renderParams
+};
+
+/* ================= 启动 ================= */
+function boot(){
+  renderFxList();
+  renderPresets();
+  renderSwatches();
+  setTool('select');
+  $('#brush').value = state.brush;
+
+  const chip = $('#devChip');
+  if(chip){
+    chip.innerHTML = '<b>' + DEVICE_INFO.model + '</b><span>' + DEVICE_INFO.leds + ' 灯位 · ' +
+      (KEYS.length - 4) + ' 键</span>';
+    chip.title = '布局与灯珠编号取自本机 Aura Creator 设备表 ' + DEVICE_INFO.csv +
+      '.csv（VID/PID ' + DEVICE_INFO.vidpid + '）。点右上「接管键盘」即可实时写入硬件。';
+  }
+
+  if(!loadStored()){
+    const p = PRESETS[0];
+    state.layers = p.build();
+    state.activeId = state.layers[0].id;
+  }
+  $('#durInput').value = state.duration;
+  $('#loopChk').checked = state.loop;
+
+  renderLayerList();
+  renderParams();
+  renderTimeline();
+  renderRuler();
+  syncTransport();
+  syncUndoButtons();
+  fitView();
+
+  requestAnimationFrame(function(now){
+    t0 = now;
+    requestAnimationFrame(loop);
+  });
+}
+
+boot();
+
+})();
+</script>
+</body>
+</html>
